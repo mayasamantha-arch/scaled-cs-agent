@@ -1,0 +1,301 @@
+account_id,company_name,region,country,channel,product,arr_eur,licences_purchased,licences_deployed,active_users_30d,logins_trend_90d_pct,support_tickets_90d,open_p1_tickets,nps,last_email_sentiment,champion_left,days_since_csm_contact,renewal_date,days_to_renewal,planted_pattern
+ACC-1000,Echo Mobility Ltd,Southern Europe,Italy,Partner / MSP,Data Governance,60000,500,348,208,-6.5,0,0,10,positive,False,32,2027-01-16,26,healthy
+ACC-1001,Nord Retail Ltd,UK & Ireland,Ireland,Direct,Endpoint Protection,30000,250,230,214,-9.8,6,0,7,neutral,False,26,2027-05-22,152,healthy
+ACC-1002,Alto Logistics SAS,DACH,Switzerland,Direct,Endpoint Protection,6000,100,89,67,-9.1,3,0,6,neutral,True,58,2027-11-17,331,champion_left
+ACC-1003,Orbit Media SAS,Southern Europe,Italy,Direct,Data Governance,60000,1000,345,183,-1.3,6,0,8,positive,False,27,2027-04-17,117,low_deployment
+ACC-1004,Gamma Travel SAS,Nordics,Norway,Direct,Data Governance,40000,500,436,230,11.1,6,0,6,positive,False,7,2027-06-10,171,healthy
+ACC-1005,Lumen Media GmbH,Nordics,Finland,Direct,Backup & Recovery,6000,50,32,19,8.6,4,0,8,neutral,False,32,2027-10-25,308,healthy
+ACC-1006,Nova Pharma SAS,Southern Europe,Italy,Direct,Endpoint Protection,40000,500,458,343,0.6,0,0,9,positive,False,34,2027-09-27,280,healthy
+ACC-1007,Orbit Media BV,DACH,Germany,Distributor,Backup & Recovery,15000,100,66,44,-56.3,5,0,4,neutral,False,155,2027-02-12,53,silent_churn
+ACC-1008,Faro Insurance S.p.A.,Middle East,Saudi Arabia,Direct,Data Governance,9000,150,96,90,-0.9,14,4,2,negative,False,20,2027-10-17,300,support_pain
+ACC-1009,Verde Energy S.p.A.,Middle East,UAE,Direct,Backup & Recovery,15000,100,98,71,-21.9,6,0,7,neutral,True,30,2027-12-09,353,champion_left
+ACC-1010,Cobalt Energy AB,Middle East,Egypt,Direct,Data Governance,4000,50,30,18,7.7,0,0,7,positive,False,7,2027-06-18,179,healthy
+ACC-1011,Nord Insurance BV,UK & Ireland,Ireland,Direct,Identity Security,150000,1000,444,302,-13.0,3,0,8,positive,False,34,2027-01-27,37,low_deployment
+ACC-1012,Faro Engineering Ltd,UK & Ireland,Ireland,Distributor,Identity Security,7500,50,33,26,1.6,6,0,6,positive,False,60,2027-10-08,291,healthy
+ACC-1013,Faro Pharma SAS,UK & Ireland,Ireland,Partner / MSP,Identity Security,22500,150,102,82,0.0,26,3,5,negative,False,29,2027-05-15,145,support_pain
+ACC-1014,Alto Engineering S.p.A.,DACH,Germany,Direct,Backup & Recovery,1500,25,22,20,-8.6,4,0,9,neutral,False,59,2027-09-28,281,healthy
+ACC-1015,Nord Energy S.L.,UK & Ireland,Ireland,Direct,Endpoint Protection,2000,25,20,12,-9.0,0,0,9,neutral,False,41,2027-09-24,277,healthy
+ACC-1016,Alto Travel S.p.A.,Nordics,Norway,Direct,Identity Security,60000,1000,603,554,5.5,4,0,6,positive,False,18,2027-09-16,269,healthy
+ACC-1017,Faro Health S.L.,Nordics,Norway,Direct,Identity Security,15000,250,216,118,3.9,5,0,6,negative,False,13,2027-05-15,145,healthy
+ACC-1018,Lumen Pharma S.L.,DACH,Germany,Direct,Data Governance,60000,500,401,260,-3.7,6,0,6,positive,False,32,2027-05-21,151,healthy
+ACC-1019,Vela Systems BV,Middle East,Egypt,Distributor,Backup & Recovery,9000,150,96,53,-30.6,5,0,7,neutral,True,58,2027-07-08,199,champion_left
+ACC-1020,Nova Health SAS,DACH,Germany,Distributor,Data Governance,40000,500,433,388,-1.2,19,2,3,negative,False,52,2027-03-20,89,support_pain
+ACC-1021,Kappa Energy Ltd,UK & Ireland,Ireland,Partner / MSP,Data Governance,3000,50,37,31,-9.0,3,0,7,positive,False,34,2027-06-28,189,healthy
+ACC-1022,Terra Health AB,DACH,Austria,Distributor,Endpoint Protection,60000,1000,986,505,-3.0,5,0,10,positive,False,58,2027-10-01,284,healthy
+ACC-1023,Delta Systems GmbH,Southern Europe,Italy,Direct,Endpoint Protection,37500,250,239,119,21.8,3,0,10,positive,False,12,2027-07-16,207,expansion
+ACC-1024,Nova Foods S.L.,Middle East,Saudi Arabia,Direct,Endpoint Protection,30000,500,443,302,-53.3,2,0,4,negative,False,160,2027-02-22,63,silent_churn
+ACC-1025,Kappa Pharma S.L.,Nordics,Finland,Direct,Identity Security,12000,150,47,43,-13.1,6,0,7,neutral,False,23,2027-09-20,273,low_deployment
+ACC-1026,Cobalt Finance S.p.A.,UK & Ireland,United Kingdom,Direct,Backup & Recovery,2000,25,24,19,5.3,6,0,6,positive,False,45,2027-10-21,304,healthy
+ACC-1027,Echo Finance BV,Southern Europe,Spain,Distributor,Data Governance,4000,50,46,35,-32.0,3,0,5,negative,False,160,2027-03-13,82,silent_churn
+ACC-1028,Kappa Foods S.L.,UK & Ireland,Ireland,Direct,Backup & Recovery,18000,150,135,110,11.0,2,0,10,positive,False,20,2027-05-20,150,healthy
+ACC-1029,Atlas Finance BV,UK & Ireland,United Kingdom,Partner / MSP,Backup & Recovery,7500,50,43,25,7.7,0,0,9,positive,False,39,2027-08-26,248,healthy
+ACC-1030,Cobalt Logistics GmbH,Middle East,Saudi Arabia,Direct,Data Governance,9000,150,62,38,-5.2,3,0,9,neutral,False,52,2027-10-06,289,low_deployment
+ACC-1031,Nord Systems BV,UK & Ireland,Ireland,Distributor,Endpoint Protection,3000,50,47,27,30.4,5,0,10,positive,False,32,2027-03-10,79,expansion
+ACC-1032,Kappa Energy BV,Nordics,Norway,Direct,Identity Security,60000,1000,788,405,8.7,0,0,8,positive,False,9,2027-11-29,343,healthy
+ACC-1033,Orbit Foods Ltd,UK & Ireland,United Kingdom,Partner / MSP,Endpoint Protection,9000,150,123,67,-12.6,5,0,8,neutral,True,15,2027-11-06,320,champion_left
+ACC-1034,Atlas Pharma S.L.,Middle East,Egypt,Direct,Endpoint Protection,22500,150,147,96,24.8,4,0,9,positive,False,54,2027-06-03,164,expansion
+ACC-1035,Faro Insurance GmbH,Southern Europe,Spain,Partner / MSP,Endpoint Protection,150000,1000,437,377,-9.6,5,0,9,neutral,False,32,2027-03-31,100,low_deployment
+ACC-1036,Nord Health GmbH,DACH,Germany,Direct,Endpoint Protection,60000,1000,711,513,1.3,6,0,9,neutral,False,47,2027-07-13,204,healthy
+ACC-1037,Alto Foods S.p.A.,DACH,Austria,Partner / MSP,Identity Security,30000,250,205,175,-51.6,1,0,6,negative,False,135,2027-03-28,97,silent_churn
+ACC-1038,Verde Telecom S.p.A.,DACH,Switzerland,Direct,Identity Security,30000,250,197,120,3.3,3,0,10,positive,False,49,2027-08-20,242,healthy
+ACC-1039,Vela Logistics SAS,UK & Ireland,United Kingdom,Partner / MSP,Endpoint Protection,75000,500,355,235,4.7,6,0,10,neutral,False,11,2027-04-09,109,healthy
+ACC-1040,Nord Health Ltd,Southern Europe,Italy,Direct,Data Governance,30000,250,219,156,-6.8,6,0,9,positive,False,5,2027-10-20,303,healthy
+ACC-1041,Helio Mobility BV,Southern Europe,Italy,Partner / MSP,Data Governance,22500,150,94,57,5.7,0,0,7,positive,False,41,2027-06-04,165,healthy
+ACC-1042,Orbit Energy S.p.A.,Nordics,Finland,Partner / MSP,Identity Security,15000,100,72,57,5.5,4,0,6,negative,False,18,2027-11-16,330,healthy
+ACC-1043,Delta Finance Ltd,Southern Europe,Spain,Partner / MSP,Identity Security,22500,150,63,49,0.8,5,0,8,neutral,False,34,2027-02-05,46,low_deployment
+ACC-1044,Blue Travel GmbH,DACH,Germany,Partner / MSP,Endpoint Protection,1500,25,16,8,-49.4,5,0,6,negative,False,126,2027-02-08,49,silent_churn
+ACC-1045,Cobalt Retail GmbH,Southern Europe,Italy,Direct,Endpoint Protection,3000,50,49,38,-37.2,2,0,4,negative,False,192,2027-02-09,50,silent_churn
+ACC-1046,Faro Labs GmbH,DACH,Switzerland,Direct,Endpoint Protection,2000,25,18,14,-49.0,2,0,6,neutral,False,116,2027-01-19,29,silent_churn
+ACC-1047,Helio Insurance S.p.A.,Middle East,Saudi Arabia,Partner / MSP,Endpoint Protection,75000,500,451,423,-4.9,4,0,7,negative,False,33,2027-09-05,258,healthy
+ACC-1048,Kappa Labs AB,Middle East,UAE,Direct,Identity Security,37500,250,159,149,-34.9,0,0,6,negative,False,140,2027-02-08,49,silent_churn
+ACC-1049,Vela Engineering AB,Middle East,Egypt,Partner / MSP,Data Governance,40000,500,472,236,-3.1,6,0,9,positive,False,55,2027-09-16,269,healthy
+ACC-1050,Atlas Logistics S.L.,UK & Ireland,Ireland,Partner / MSP,Data Governance,37500,250,184,162,3.8,19,4,3,negative,False,25,2027-04-06,106,support_pain
+ACC-1051,Terra Systems AB,Nordics,Denmark,Partner / MSP,Backup & Recovery,9000,150,97,51,-44.0,2,0,6,neutral,False,167,2027-01-23,33,silent_churn
+ACC-1052,Vela Energy SAS,DACH,Switzerland,Direct,Backup & Recovery,150000,1000,981,769,5.7,6,0,9,neutral,False,7,2027-11-12,326,healthy
+ACC-1053,Gamma Pharma BV,Southern Europe,Spain,Direct,Identity Security,6000,50,48,35,-8.9,6,0,6,positive,False,28,2027-08-08,230,healthy
+ACC-1054,Sole Mobility S.L.,Southern Europe,Portugal,Partner / MSP,Data Governance,150000,1000,847,451,-36.7,4,0,5,neutral,False,190,2027-03-05,74,silent_churn
+ACC-1055,Pixel Foods Ltd,DACH,Austria,Partner / MSP,Backup & Recovery,120000,1000,679,429,-5.2,3,0,6,neutral,True,41,2027-07-02,193,champion_left
+ACC-1056,Lumen Pharma Ltd,Middle East,Egypt,Distributor,Backup & Recovery,18000,150,136,114,-4.2,6,0,8,positive,False,17,2027-11-13,327,healthy
+ACC-1057,Sole Media AB,DACH,Austria,Distributor,Identity Security,3000,25,22,16,-7.7,2,0,8,neutral,False,16,2027-04-12,112,healthy
+ACC-1058,Pixel Logistics S.L.,DACH,Austria,Partner / MSP,Data Governance,120000,1000,986,533,59.2,0,0,10,positive,False,14,2027-04-25,125,expansion
+ACC-1059,Helio Energy SAS,DACH,Switzerland,Direct,Data Governance,60000,500,416,269,-6.7,2,0,6,neutral,True,35,2027-01-12,22,champion_left
+ACC-1060,Faro Finance AB,DACH,Switzerland,Partner / MSP,Identity Security,9000,150,98,69,13.7,2,0,9,positive,False,20,2027-10-02,285,healthy
+ACC-1061,Sole Retail SAS,Nordics,Sweden,Direct,Endpoint Protection,150000,1000,846,512,13.5,2,0,6,neutral,False,18,2027-08-15,237,healthy
+ACC-1062,Nord Energy S.p.A.,Southern Europe,Spain,Partner / MSP,Identity Security,8000,100,98,51,-5.9,6,0,9,neutral,True,18,2027-11-24,338,champion_left
+ACC-1063,Lumen Media S.L.,Southern Europe,Portugal,Partner / MSP,Backup & Recovery,4000,50,46,43,-4.2,6,0,7,neutral,False,43,2027-01-01,11,healthy
+ACC-1064,Verde Labs AB,Southern Europe,Italy,Direct,Backup & Recovery,3000,25,7,5,-0.1,2,0,6,positive,False,8,2027-03-05,74,low_deployment
+ACC-1065,Helio Health Ltd,Middle East,Saudi Arabia,Direct,Endpoint Protection,9000,150,93,49,2.0,3,0,9,neutral,False,36,2027-08-15,237,healthy
+ACC-1066,Nord Finance S.L.,Nordics,Norway,Partner / MSP,Endpoint Protection,22500,150,95,78,-52.0,6,0,6,negative,False,118,2027-03-04,73,silent_churn
+ACC-1067,Verde Finance S.L.,UK & Ireland,Ireland,Distributor,Data Governance,1500,25,23,14,-18.2,0,0,8,neutral,True,40,2027-01-30,40,champion_left
+ACC-1068,Verde Insurance S.L.,Southern Europe,Spain,Partner / MSP,Data Governance,30000,250,185,138,4.4,1,0,7,neutral,False,19,2027-02-24,65,healthy
+ACC-1069,Gamma Pharma GmbH,Middle East,Egypt,Direct,Backup & Recovery,15000,250,210,187,6.4,23,1,3,negative,False,22,2027-06-07,168,support_pain
+ACC-1070,Helio Logistics SAS,Southern Europe,Portugal,Direct,Data Governance,20000,250,187,106,-8.5,1,0,8,neutral,True,25,2027-10-17,300,champion_left
+ACC-1071,Kappa Finance AB,Nordics,Finland,Direct,Identity Security,37500,250,76,48,-4.5,4,0,6,positive,False,12,2027-05-25,155,low_deployment
+ACC-1072,Kappa Media AB,DACH,Germany,Distributor,Endpoint Protection,80000,1000,905,669,-2.8,0,0,6,positive,False,32,2027-03-30,99,healthy
+ACC-1073,Nord Health BV,Southern Europe,Spain,Distributor,Data Governance,60000,1000,246,125,-12.7,0,0,8,neutral,False,41,2027-07-26,217,low_deployment
+ACC-1074,Alto Media SAS,DACH,Germany,Direct,Identity Security,9000,150,104,88,4.7,4,0,6,positive,False,24,2027-06-22,183,healthy
+ACC-1075,Cobalt Labs BV,DACH,Austria,Partner / MSP,Data Governance,40000,500,347,322,-6.3,1,0,7,neutral,False,53,2027-12-01,345,healthy
+ACC-1076,Blue Systems AB,Middle East,Egypt,Direct,Data Governance,60000,500,472,294,5.7,1,0,9,positive,False,33,2027-11-19,333,healthy
+ACC-1077,Cobalt Media S.p.A.,Nordics,Sweden,Distributor,Data Governance,3000,25,23,14,-40.6,6,0,6,neutral,False,176,2027-01-10,20,silent_churn
+ACC-1078,Pixel Finance BV,Southern Europe,Spain,Direct,Backup & Recovery,30000,500,400,365,-24.1,1,0,9,neutral,True,38,2027-09-24,277,champion_left
+ACC-1079,Pixel Health AB,DACH,Germany,Partner / MSP,Backup & Recovery,6000,100,82,53,-30.8,2,0,10,neutral,True,26,2027-02-10,51,champion_left
+ACC-1080,Cobalt Energy S.p.A.,DACH,Switzerland,Distributor,Identity Security,18000,150,138,127,-59.4,6,0,4,negative,False,114,2027-01-28,38,silent_churn
+ACC-1081,Orbit Health BV,Southern Europe,Spain,Partner / MSP,Identity Security,60000,1000,803,537,3.5,5,0,10,positive,False,26,2027-11-12,326,healthy
+ACC-1082,Cobalt Travel BV,Nordics,Sweden,Direct,Data Governance,18000,150,130,78,-4.1,3,0,10,positive,False,52,2027-08-17,239,healthy
+ACC-1083,Sole Media Ltd,Nordics,Norway,Partner / MSP,Backup & Recovery,150000,1000,801,573,0.5,1,0,7,neutral,False,13,2027-05-08,138,healthy
+ACC-1084,Kappa Finance Ltd,DACH,Germany,Direct,Backup & Recovery,80000,1000,996,722,36.6,1,0,10,positive,False,19,2027-08-18,240,expansion
+ACC-1085,Alto Logistics S.L.,DACH,Germany,Direct,Identity Security,120000,1000,916,460,-6.6,2,0,9,neutral,False,13,2027-08-28,250,healthy
+ACC-1086,Helio Media Ltd,Middle East,Egypt,Partner / MSP,Identity Security,37500,250,64,58,-12.8,2,0,6,positive,False,31,2027-11-23,337,low_deployment
+ACC-1087,Blue Pharma GmbH,UK & Ireland,Ireland,Distributor,Endpoint Protection,9000,150,126,112,-4.0,14,1,5,negative,False,10,2027-09-25,278,support_pain
+ACC-1088,Nord Engineering SAS,Southern Europe,Spain,Direct,Data Governance,60000,1000,737,485,8.3,5,0,6,neutral,False,52,2027-06-19,180,healthy
+ACC-1089,Faro Labs S.L.,Nordics,Denmark,Direct,Identity Security,80000,1000,965,912,32.4,3,0,10,positive,False,7,2027-04-12,112,expansion
+ACC-1090,Sole Travel BV,DACH,Austria,Partner / MSP,Backup & Recovery,60000,1000,969,786,58.9,0,0,10,positive,False,30,2027-08-13,235,expansion
+ACC-1091,Sole Labs Ltd,Nordics,Sweden,Partner / MSP,Endpoint Protection,12000,150,122,98,-22.2,0,0,8,neutral,True,24,2027-08-16,238,champion_left
+ACC-1092,Kappa Insurance SAS,Middle East,Saudi Arabia,Direct,Data Governance,6000,100,63,35,5.9,16,4,2,negative,False,48,2027-03-22,91,support_pain
+ACC-1093,Orbit Labs AB,Middle East,UAE,Direct,Backup & Recovery,20000,250,217,111,-46.1,2,0,4,neutral,False,158,2027-02-09,50,silent_churn
+ACC-1094,Faro Media S.L.,DACH,Austria,Distributor,Identity Security,75000,500,342,280,-28.5,5,0,5,negative,False,131,2027-01-16,26,silent_churn
+ACC-1095,Pixel Telecom SAS,UK & Ireland,Ireland,Partner / MSP,Data Governance,20000,250,162,85,-47.1,1,0,4,neutral,False,177,2027-03-16,85,silent_churn
+ACC-1096,Atlas Media BV,Nordics,Sweden,Direct,Backup & Recovery,6000,50,42,39,-29.5,5,0,10,neutral,True,58,2027-10-09,292,champion_left
+ACC-1097,Vela Mobility AB,Middle East,UAE,Direct,Identity Security,8000,100,96,53,45.4,1,0,10,positive,False,38,2027-05-25,155,expansion
+ACC-1098,Gamma Finance AB,Middle East,Egypt,Partner / MSP,Data Governance,4000,50,47,37,21.8,4,0,10,positive,False,41,2027-01-21,31,expansion
+ACC-1099,Rivo Energy S.L.,Middle East,Saudi Arabia,Partner / MSP,Endpoint Protection,60000,500,396,272,10.1,5,0,9,positive,False,9,2027-01-30,40,healthy
+ACC-1100,Pixel Engineering AB,DACH,Switzerland,Partner / MSP,Identity Security,120000,1000,990,624,-50.6,2,0,3,neutral,False,106,2027-01-23,33,silent_churn
+ACC-1101,Echo Labs S.p.A.,DACH,Switzerland,Direct,Endpoint Protection,60000,500,337,311,-6.0,4,0,9,positive,False,24,2027-09-11,264,healthy
+ACC-1102,Sole Insurance GmbH,Southern Europe,Italy,Direct,Data Governance,15000,100,83,74,11.1,5,0,9,positive,False,5,2027-02-24,65,healthy
+ACC-1103,Pixel Systems BV,Southern Europe,Portugal,Distributor,Endpoint Protection,20000,250,245,230,44.4,3,0,9,positive,False,40,2027-05-23,153,expansion
+ACC-1104,Lumen Systems AB,UK & Ireland,United Kingdom,Direct,Data Governance,37500,250,200,180,-8.9,1,0,8,neutral,False,38,2027-08-21,243,healthy
+ACC-1105,Nova Mobility GmbH,Middle East,Egypt,Direct,Identity Security,120000,1000,837,718,-59.4,4,0,6,negative,False,117,2027-01-19,29,silent_churn
+ACC-1106,Verde Energy Ltd,Southern Europe,Portugal,Partner / MSP,Data Governance,12000,150,121,112,8.0,6,0,9,positive,False,48,2027-05-04,134,healthy
+ACC-1107,Rivo Travel AB,UK & Ireland,Ireland,Direct,Endpoint Protection,40000,500,382,355,-25.1,3,0,6,negative,False,136,2027-03-13,82,silent_churn
+ACC-1108,Faro Travel BV,DACH,Switzerland,Partner / MSP,Endpoint Protection,12000,150,51,36,-5.2,2,0,7,negative,False,24,2027-05-27,157,low_deployment
+ACC-1109,Terra Telecom GmbH,Southern Europe,Portugal,Direct,Endpoint Protection,75000,500,479,334,-0.1,2,0,7,positive,False,23,2027-02-09,50,healthy
+ACC-1110,Cobalt Retail SAS,Middle East,Egypt,Partner / MSP,Backup & Recovery,8000,100,64,43,-33.4,1,0,7,neutral,True,38,2027-04-25,125,champion_left
+ACC-1111,Blue Travel S.p.A.,Middle East,UAE,Partner / MSP,Identity Security,22500,150,27,23,-0.2,2,0,8,positive,False,8,2027-02-14,55,low_deployment
+ACC-1112,Faro Media GmbH,Southern Europe,Spain,Distributor,Identity Security,150000,1000,674,636,-56.2,6,0,5,negative,False,200,2027-02-16,57,silent_churn
+ACC-1113,Vela Mobility SAS,Middle East,Saudi Arabia,Partner / MSP,Identity Security,8000,100,92,59,-1.7,5,0,9,neutral,False,50,2027-04-05,105,healthy
+ACC-1114,Terra Finance S.p.A.,Middle East,Egypt,Partner / MSP,Endpoint Protection,22500,150,120,73,-7.8,5,0,6,positive,False,13,2027-09-01,254,healthy
+ACC-1115,Vela Telecom Ltd,DACH,Austria,Partner / MSP,Endpoint Protection,15000,250,176,142,-1.0,1,0,6,neutral,False,34,2027-06-06,167,healthy
+ACC-1116,Helio Engineering BV,DACH,Switzerland,Direct,Data Governance,4000,50,49,41,52.1,3,0,9,positive,False,49,2027-10-08,291,expansion
+ACC-1117,Gamma Labs Ltd,Middle East,Egypt,Distributor,Data Governance,6000,100,96,77,-54.2,6,0,6,neutral,False,184,2027-03-12,81,silent_churn
+ACC-1118,Alto Media Ltd,Southern Europe,Spain,Distributor,Backup & Recovery,7500,50,49,33,43.1,3,0,9,positive,False,30,2027-05-10,140,expansion
+ACC-1119,Sole Retail S.p.A.,Nordics,Sweden,Distributor,Data Governance,15000,100,99,78,35.0,5,0,9,positive,False,29,2027-08-17,239,expansion
+ACC-1120,Verde Logistics BV,Middle East,UAE,Partner / MSP,Backup & Recovery,40000,500,466,290,-31.2,2,0,5,neutral,False,106,2027-03-04,73,silent_churn
+ACC-1121,Blue Health AB,UK & Ireland,United Kingdom,Distributor,Identity Security,1500,25,20,14,1.2,5,0,6,positive,False,7,2027-07-24,215,healthy
+ACC-1122,Orbit Pharma SAS,Middle East,Saudi Arabia,Partner / MSP,Data Governance,30000,250,173,160,11.9,5,0,10,positive,False,24,2027-05-20,150,healthy
+ACC-1123,Lumen Insurance GmbH,Southern Europe,Spain,Distributor,Data Governance,75000,500,132,83,2.0,3,0,9,positive,False,29,2027-04-04,104,low_deployment
+ACC-1124,Helio Logistics BV,Nordics,Denmark,Direct,Identity Security,12000,150,25,20,-9.6,0,0,9,neutral,False,10,2027-10-01,284,low_deployment
+ACC-1125,Faro Systems BV,Nordics,Denmark,Direct,Data Governance,120000,1000,984,897,48.2,1,0,10,positive,False,12,2027-09-02,255,expansion
+ACC-1126,Blue Mobility BV,Middle East,Egypt,Direct,Identity Security,12000,100,21,13,-10.9,3,0,9,positive,False,51,2027-08-28,250,low_deployment
+ACC-1127,Sole Health S.p.A.,Southern Europe,Spain,Partner / MSP,Data Governance,37500,250,179,126,-27.0,1,0,6,negative,False,118,2027-02-06,47,silent_churn
+ACC-1128,Rivo Systems Ltd,UK & Ireland,United Kingdom,Partner / MSP,Data Governance,15000,250,240,143,48.3,6,0,9,positive,False,31,2027-03-11,80,expansion
+ACC-1129,Verde Media S.p.A.,Nordics,Sweden,Direct,Endpoint Protection,3750,25,24,13,52.2,2,0,9,positive,False,6,2027-09-14,267,expansion
+ACC-1130,Alto Pharma BV,DACH,Austria,Partner / MSP,Backup & Recovery,150000,1000,631,550,14.0,3,0,10,positive,False,49,2027-04-25,125,healthy
+ACC-1131,Verde Travel AB,Southern Europe,Spain,Distributor,Identity Security,22500,150,123,115,-25.1,0,0,7,neutral,True,59,2027-08-10,232,champion_left
+ACC-1132,Pixel Travel Ltd,UK & Ireland,Ireland,Direct,Identity Security,6000,100,96,73,7.1,22,1,3,negative,False,7,2027-04-01,101,support_pain
+ACC-1133,Alto Systems AB,Middle East,Saudi Arabia,Partner / MSP,Data Governance,60000,500,376,227,8.5,6,0,6,neutral,False,27,2027-01-27,37,healthy
+ACC-1134,Pixel Retail BV,DACH,Germany,Partner / MSP,Identity Security,60000,500,456,348,1.3,1,0,8,neutral,False,29,2027-08-09,231,healthy
+ACC-1135,Sole Insurance S.L.,Southern Europe,Italy,Direct,Backup & Recovery,8000,100,75,47,9.6,1,0,9,positive,False,11,2027-02-15,56,healthy
+ACC-1136,Faro Travel S.p.A.,UK & Ireland,Ireland,Partner / MSP,Identity Security,22500,150,142,117,36.6,4,0,9,positive,False,55,2027-06-15,176,expansion
+ACC-1137,Lumen Foods Ltd,Nordics,Denmark,Distributor,Endpoint Protection,6000,50,36,25,-57.3,0,0,6,neutral,False,107,2027-02-05,46,silent_churn
+ACC-1138,Pixel Systems S.L.,Middle East,Saudi Arabia,Partner / MSP,Data Governance,120000,1000,776,450,0.8,18,4,4,negative,False,25,2027-11-04,318,support_pain
+ACC-1139,Delta Labs BV,Middle East,UAE,Direct,Backup & Recovery,15000,100,71,65,9.6,17,1,5,negative,False,17,2027-10-30,313,support_pain
+ACC-1140,Atlas Media Ltd,Nordics,Finland,Partner / MSP,Endpoint Protection,6000,50,34,24,6.5,27,4,6,negative,False,9,2027-08-17,239,support_pain
+ACC-1141,Verde Foods S.p.A.,Middle East,Egypt,Partner / MSP,Identity Security,30000,500,321,175,-37.4,5,0,5,negative,False,157,2027-02-25,66,silent_churn
+ACC-1142,Alto Retail BV,Nordics,Norway,Distributor,Identity Security,22500,150,136,93,4.7,4,0,7,positive,False,6,2027-09-04,257,healthy
+ACC-1143,Nord Pharma Ltd,DACH,Austria,Partner / MSP,Identity Security,15000,100,91,57,3.0,2,0,9,positive,False,51,2027-08-19,241,healthy
+ACC-1144,Pixel Logistics SAS,UK & Ireland,United Kingdom,Partner / MSP,Identity Security,20000,250,183,145,0.7,3,0,7,neutral,False,45,2027-04-04,104,healthy
+ACC-1145,Rivo Retail S.L.,Nordics,Finland,Partner / MSP,Data Governance,9000,150,132,85,-4.9,6,0,6,neutral,False,56,2027-10-01,284,healthy
+ACC-1146,Nord Retail S.p.A.,Middle East,Egypt,Direct,Identity Security,15000,100,98,78,31.9,2,0,9,positive,False,44,2027-03-29,98,expansion
+ACC-1147,Cobalt Foods S.p.A.,DACH,Switzerland,Direct,Data Governance,7500,50,16,11,5.0,3,0,9,positive,False,45,2027-10-02,285,low_deployment
+ACC-1148,Nova Insurance BV,Middle East,UAE,Direct,Backup & Recovery,120000,1000,980,526,-36.0,1,0,6,neutral,False,128,2027-03-02,71,silent_churn
+ACC-1149,Sole Media BV,DACH,Germany,Partner / MSP,Data Governance,30000,250,166,140,1.4,5,0,9,neutral,False,12,2027-10-20,303,healthy
+ACC-1150,Alto Labs BV,Middle East,UAE,Distributor,Identity Security,9000,150,134,118,6.3,1,0,8,neutral,False,7,2027-08-18,240,healthy
+ACC-1151,Echo Travel SAS,UK & Ireland,Ireland,Distributor,Identity Security,150000,1000,666,504,-39.1,1,0,5,negative,False,96,2027-02-15,56,silent_churn
+ACC-1152,Terra Pharma GmbH,Nordics,Sweden,Direct,Backup & Recovery,8000,100,88,49,-6.7,1,0,8,neutral,False,53,2027-12-12,356,healthy
+ACC-1153,Alto Insurance AB,Southern Europe,Spain,Direct,Data Governance,30000,250,65,42,-1.7,3,0,9,positive,False,5,2027-02-16,57,low_deployment
+ACC-1154,Orbit Labs GmbH,UK & Ireland,Ireland,Direct,Data Governance,12000,100,98,49,21.8,4,0,10,positive,False,36,2027-06-24,185,expansion
+ACC-1155,Orbit Logistics GmbH,UK & Ireland,United Kingdom,Partner / MSP,Identity Security,60000,500,331,300,13.3,2,0,6,neutral,False,21,2027-02-11,52,healthy
+ACC-1156,Verde Engineering GmbH,Nordics,Sweden,Partner / MSP,Data Governance,30000,500,300,243,1.9,1,0,10,positive,False,48,2027-08-15,237,healthy
+ACC-1157,Lumen Retail AB,Southern Europe,Italy,Partner / MSP,Identity Security,9000,150,54,51,-12.3,2,0,8,neutral,False,13,2027-07-14,205,low_deployment
+ACC-1158,Verde Mobility SAS,Nordics,Norway,Direct,Data Governance,40000,500,425,231,-6.2,3,0,10,neutral,False,60,2027-04-21,121,healthy
+ACC-1159,Vela Pharma Ltd,DACH,Germany,Partner / MSP,Identity Security,6000,50,49,40,32.1,4,0,9,positive,False,23,2027-01-13,23,expansion
+ACC-1160,Atlas Systems AB,Nordics,Finland,Partner / MSP,Data Governance,2000,25,19,16,4.8,4,0,6,negative,False,25,2027-03-08,77,healthy
+ACC-1161,Faro Mobility S.p.A.,Southern Europe,Italy,Direct,Endpoint Protection,15000,250,62,48,-7.0,0,0,9,neutral,False,45,2027-09-13,266,low_deployment
+ACC-1162,Atlas Retail GmbH,Southern Europe,Portugal,Partner / MSP,Backup & Recovery,4000,50,40,21,-0.2,5,0,6,positive,False,32,2027-05-02,132,healthy
+ACC-1163,Terra Telecom Ltd,DACH,Switzerland,Partner / MSP,Backup & Recovery,40000,500,323,270,-31.2,5,0,5,neutral,False,108,2027-01-26,36,silent_churn
+ACC-1164,Orbit Systems S.p.A.,DACH,Austria,Direct,Backup & Recovery,6000,100,70,62,14.4,5,0,6,positive,False,37,2027-07-03,194,healthy
+ACC-1165,Blue Media BV,Middle East,Egypt,Distributor,Data Governance,30000,500,345,195,2.7,0,0,6,positive,False,35,2027-07-05,196,healthy
+ACC-1166,Blue Finance Ltd,UK & Ireland,Ireland,Distributor,Endpoint Protection,7500,50,5,3,-10.5,6,0,6,neutral,False,12,2027-09-14,267,low_deployment
+ACC-1167,Delta Telecom AB,DACH,Austria,Partner / MSP,Identity Security,3750,25,15,14,-5.0,4,0,8,neutral,False,20,2027-08-25,247,healthy
+ACC-1168,Vela Retail S.p.A.,UK & Ireland,United Kingdom,Partner / MSP,Identity Security,9000,150,103,85,-1.3,6,0,6,negative,False,5,2027-12-02,346,healthy
+ACC-1169,Pixel Retail AB,Nordics,Finland,Partner / MSP,Data Governance,2000,25,22,12,-7.7,14,1,6,negative,False,28,2027-08-22,244,support_pain
+ACC-1170,Gamma Retail S.p.A.,UK & Ireland,United Kingdom,Direct,Data Governance,12000,100,94,55,13.2,3,0,8,positive,False,22,2027-04-29,129,healthy
+ACC-1171,Vela Engineering SAS,Nordics,Norway,Partner / MSP,Backup & Recovery,9000,150,122,105,14.1,1,0,9,positive,False,21,2027-03-02,71,healthy
+ACC-1172,Faro Energy Ltd,UK & Ireland,Ireland,Partner / MSP,Identity Security,3000,50,47,35,58.1,3,0,10,positive,False,24,2027-05-13,143,expansion
+ACC-1173,Rivo Insurance S.p.A.,Southern Europe,Italy,Direct,Endpoint Protection,2000,25,16,8,10.6,2,0,6,neutral,False,21,2027-02-07,48,healthy
+ACC-1174,Orbit Foods S.L.,Southern Europe,Italy,Partner / MSP,Identity Security,9000,150,100,65,4.3,6,0,9,positive,False,29,2027-12-15,359,healthy
+ACC-1175,Echo Energy SAS,Southern Europe,Portugal,Distributor,Backup & Recovery,20000,250,214,126,2.5,4,0,9,positive,False,22,2027-07-15,206,healthy
+ACC-1176,Terra Logistics BV,Nordics,Norway,Distributor,Endpoint Protection,22500,150,110,95,-34.1,2,0,9,neutral,True,6,2027-06-12,173,champion_left
+ACC-1177,Gamma Systems BV,Middle East,UAE,Partner / MSP,Endpoint Protection,3000,50,49,28,34.2,4,0,9,positive,False,19,2027-10-21,304,expansion
+ACC-1178,Nova Media GmbH,Middle East,UAE,Direct,Identity Security,60000,500,489,376,-53.9,4,0,3,neutral,False,79,2027-01-16,26,silent_churn
+ACC-1179,Sole Telecom SAS,UK & Ireland,Ireland,Direct,Backup & Recovery,40000,500,198,184,2.2,2,0,6,positive,False,42,2027-03-13,82,low_deployment
+ACC-1180,Gamma Engineering S.p.A.,DACH,Austria,Direct,Endpoint Protection,8000,100,42,25,0.7,3,0,9,neutral,False,16,2027-10-14,297,low_deployment
+ACC-1181,Alto Energy S.L.,UK & Ireland,United Kingdom,Distributor,Identity Security,30000,500,489,275,13.7,19,1,5,negative,False,43,2027-06-11,172,support_pain
+ACC-1182,Orbit Travel GmbH,Southern Europe,Portugal,Partner / MSP,Data Governance,60000,500,58,39,-6.2,1,0,6,positive,False,55,2027-02-24,65,low_deployment
+ACC-1183,Verde Retail S.L.,DACH,Switzerland,Direct,Data Governance,9000,150,139,89,9.7,4,0,7,positive,False,9,2027-01-17,27,healthy
+ACC-1184,Atlas Telecom AB,UK & Ireland,United Kingdom,Partner / MSP,Endpoint Protection,15000,250,183,95,-22.0,3,0,6,neutral,True,46,2027-03-25,94,champion_left
+ACC-1185,Helio Labs S.p.A.,DACH,Austria,Direct,Identity Security,3000,50,30,18,4.3,6,0,9,positive,False,28,2027-01-01,11,healthy
+ACC-1186,Orbit Systems GmbH,UK & Ireland,Ireland,Direct,Data Governance,3750,25,23,17,-2.3,3,0,9,positive,False,47,2027-05-15,145,healthy
+ACC-1187,Faro Finance BV,Southern Europe,Spain,Partner / MSP,Backup & Recovery,22500,150,105,84,10.9,4,0,6,positive,False,49,2027-12-07,351,healthy
+ACC-1188,Rivo Health S.p.A.,Nordics,Finland,Distributor,Identity Security,37500,250,207,191,-28.5,2,0,4,neutral,False,177,2027-03-19,88,silent_churn
+ACC-1189,Terra Media GmbH,UK & Ireland,United Kingdom,Distributor,Backup & Recovery,9000,150,149,111,22.7,6,0,10,positive,False,21,2027-06-12,173,expansion
+ACC-1190,Cobalt Mobility AB,Middle East,Egypt,Partner / MSP,Identity Security,37500,250,161,99,-56.5,4,0,5,negative,False,111,2027-03-14,83,silent_churn
+ACC-1191,Cobalt Engineering SAS,DACH,Austria,Partner / MSP,Identity Security,7500,50,47,30,52.7,2,0,10,positive,False,35,2027-05-17,147,expansion
+ACC-1192,Atlas Telecom GmbH,UK & Ireland,Ireland,Partner / MSP,Endpoint Protection,75000,500,454,413,-2.0,5,0,9,neutral,False,10,2027-04-06,106,healthy
+ACC-1193,Delta Engineering Ltd,Southern Europe,Portugal,Direct,Data Governance,80000,1000,626,367,7.7,3,0,7,neutral,False,38,2027-10-18,301,healthy
+ACC-1194,Sole Systems S.p.A.,Southern Europe,Spain,Distributor,Endpoint Protection,40000,500,354,236,10.6,4,0,9,neutral,False,12,2027-12-14,358,healthy
+ACC-1195,Nova Labs S.p.A.,Southern Europe,Spain,Partner / MSP,Backup & Recovery,3750,25,4,2,-6.8,6,0,7,neutral,False,46,2027-04-25,125,low_deployment
+ACC-1196,Sole Media SAS,UK & Ireland,Ireland,Partner / MSP,Endpoint Protection,30000,250,221,111,-52.4,2,0,6,neutral,False,113,2027-03-12,81,silent_churn
+ACC-1197,Kappa Travel Ltd,DACH,Switzerland,Distributor,Data Governance,3750,25,10,5,-9.0,5,0,8,neutral,False,21,2027-12-01,345,low_deployment
+ACC-1198,Nord Telecom SAS,DACH,Switzerland,Direct,Data Governance,3000,50,43,37,-5.2,2,0,9,neutral,True,52,2027-01-18,28,champion_left
+ACC-1199,Kappa Systems S.p.A.,DACH,Switzerland,Partner / MSP,Endpoint Protection,8000,100,29,26,3.3,1,0,8,positive,False,13,2027-05-12,142,low_deployment
+ACC-1200,Delta Media Ltd,Nordics,Norway,Distributor,Data Governance,12000,100,83,59,-16.4,0,0,9,neutral,True,45,2027-10-25,308,champion_left
+ACC-1201,Orbit Insurance Ltd,Middle East,Saudi Arabia,Partner / MSP,Identity Security,9000,150,142,126,-6.2,1,0,8,positive,False,41,2027-08-22,244,healthy
+ACC-1202,Atlas Finance GmbH,DACH,Switzerland,Distributor,Data Governance,1500,25,9,6,-12.4,6,0,7,neutral,False,15,2027-09-07,260,low_deployment
+ACC-1203,Sole Foods S.p.A.,Southern Europe,Italy,Direct,Endpoint Protection,20000,250,223,181,-27.5,2,0,10,neutral,True,48,2027-01-02,12,champion_left
+ACC-1204,Delta Health BV,UK & Ireland,United Kingdom,Partner / MSP,Identity Security,60000,1000,999,661,33.7,5,0,10,positive,False,26,2027-08-10,232,expansion
+ACC-1205,Verde Pharma BV,UK & Ireland,United Kingdom,Direct,Backup & Recovery,3000,50,15,7,-3.1,2,0,6,positive,False,45,2027-05-10,140,low_deployment
+ACC-1206,Echo Foods AB,Nordics,Finland,Partner / MSP,Identity Security,9000,150,122,97,1.9,1,0,7,neutral,False,45,2027-01-04,14,healthy
+ACC-1207,Blue Media GmbH,Nordics,Sweden,Distributor,Data Governance,15000,250,249,157,34.3,3,0,10,positive,False,54,2027-05-14,144,expansion
+ACC-1208,Kappa Labs S.L.,DACH,Germany,Direct,Backup & Recovery,1500,25,3,2,-0.5,6,0,10,neutral,False,14,2027-02-15,56,low_deployment
+ACC-1209,Orbit Systems S.L.,Southern Europe,Italy,Distributor,Endpoint Protection,60000,1000,994,793,20.4,5,0,9,positive,False,12,2027-02-17,58,expansion
+ACC-1210,Blue Engineering S.p.A.,Southern Europe,Spain,Direct,Data Governance,120000,1000,327,180,0.9,3,0,8,neutral,False,49,2027-09-01,254,low_deployment
+ACC-1211,Nord Logistics SAS,Middle East,Egypt,Distributor,Identity Security,12000,150,126,66,-42.9,4,0,6,neutral,False,188,2027-02-26,67,silent_churn
+ACC-1212,Helio Logistics Ltd,DACH,Switzerland,Partner / MSP,Identity Security,15000,250,193,168,8.2,3,0,8,neutral,False,46,2027-07-16,207,healthy
+ACC-1213,Cobalt Labs S.L.,Middle East,Saudi Arabia,Direct,Data Governance,150000,1000,947,669,-40.7,3,0,4,neutral,False,123,2027-02-25,66,silent_churn
+ACC-1214,Delta Pharma SAS,Southern Europe,Italy,Partner / MSP,Endpoint Protection,22500,150,92,67,3.7,6,0,6,neutral,False,44,2027-11-22,336,healthy
+ACC-1215,Verde Insurance SAS,DACH,Germany,Direct,Endpoint Protection,80000,1000,937,659,-1.7,6,0,10,neutral,False,50,2027-12-02,346,healthy
+ACC-1216,Delta Retail BV,DACH,Switzerland,Direct,Data Governance,120000,1000,987,764,36.4,0,0,10,positive,False,36,2027-03-12,81,expansion
+ACC-1217,Echo Telecom Ltd,UK & Ireland,Ireland,Partner / MSP,Data Governance,3750,25,10,7,-12.3,5,0,10,positive,False,33,2027-08-22,244,low_deployment
+ACC-1218,Atlas Mobility SAS,Middle East,Saudi Arabia,Partner / MSP,Endpoint Protection,20000,250,219,196,-25.3,6,0,7,neutral,True,47,2027-11-03,317,champion_left
+ACC-1219,Helio Telecom S.L.,Nordics,Norway,Partner / MSP,Identity Security,15000,100,98,57,57.4,4,0,9,positive,False,49,2027-10-07,290,expansion
+ACC-1220,Atlas Insurance Ltd,UK & Ireland,Ireland,Partner / MSP,Backup & Recovery,30000,500,206,184,-4.3,4,0,10,negative,False,50,2027-08-01,223,low_deployment
+ACC-1221,Rivo Retail AB,Nordics,Denmark,Distributor,Identity Security,1500,25,5,2,0.1,1,0,8,neutral,False,14,2027-01-31,41,low_deployment
+ACC-1222,Nova Telecom S.L.,Middle East,Saudi Arabia,Direct,Data Governance,6000,50,43,32,-8.8,3,0,9,positive,False,55,2027-12-16,360,healthy
+ACC-1223,Echo Retail GmbH,UK & Ireland,Ireland,Direct,Endpoint Protection,80000,1000,910,526,14.1,2,0,9,positive,False,48,2027-02-07,48,healthy
+ACC-1224,Blue Insurance SAS,Middle East,Saudi Arabia,Partner / MSP,Endpoint Protection,4000,50,41,26,-3.6,2,0,9,neutral,False,14,2027-01-20,30,healthy
+ACC-1225,Vela Energy BV,Nordics,Norway,Partner / MSP,Data Governance,3000,25,20,12,-45.9,4,0,4,negative,False,119,2027-02-02,43,silent_churn
+ACC-1226,Pixel Foods AB,Middle East,Egypt,Partner / MSP,Backup & Recovery,1500,25,5,4,3.3,5,0,10,negative,False,20,2027-01-20,30,low_deployment
+ACC-1227,Faro Media Ltd,Middle East,Saudi Arabia,Partner / MSP,Identity Security,37500,250,198,184,-2.6,5,0,7,positive,False,10,2027-02-18,59,healthy
+ACC-1228,Blue Retail Ltd,UK & Ireland,Ireland,Direct,Endpoint Protection,60000,1000,682,561,10.7,5,0,9,neutral,False,9,2027-03-19,88,healthy
+ACC-1229,Gamma Logistics SAS,Middle East,UAE,Distributor,Endpoint Protection,20000,250,71,55,-2.2,3,0,9,positive,False,6,2027-07-18,209,low_deployment
+ACC-1230,Sole Logistics AB,Middle East,UAE,Distributor,Identity Security,12000,100,84,53,-41.3,3,0,5,neutral,False,92,2027-02-24,65,silent_churn
+ACC-1231,Echo Health S.p.A.,Southern Europe,Italy,Direct,Endpoint Protection,3750,25,20,18,13.7,2,0,7,neutral,False,51,2027-06-25,186,healthy
+ACC-1232,Nord Systems S.p.A.,UK & Ireland,United Kingdom,Partner / MSP,Identity Security,3000,50,9,6,-11.1,4,0,9,neutral,False,9,2027-05-28,158,low_deployment
+ACC-1233,Nord Finance S.p.A.,Southern Europe,Spain,Direct,Identity Security,15000,250,240,181,-2.1,3,0,8,neutral,False,24,2027-10-26,309,healthy
+ACC-1234,Lumen Travel AB,UK & Ireland,Ireland,Direct,Backup & Recovery,12000,100,65,57,-56.2,3,0,3,negative,False,157,2027-03-23,92,silent_churn
+ACC-1235,Faro Labs SAS,Southern Europe,Italy,Partner / MSP,Endpoint Protection,60000,1000,925,834,4.5,6,0,10,positive,False,7,2027-10-09,292,healthy
+ACC-1236,Helio Pharma S.p.A.,Nordics,Denmark,Partner / MSP,Identity Security,120000,1000,653,609,2.5,0,0,9,positive,False,5,2027-12-05,349,healthy
+ACC-1237,Blue Pharma S.p.A.,Nordics,Denmark,Partner / MSP,Endpoint Protection,4000,50,44,29,2.1,2,0,6,positive,False,36,2027-04-28,128,healthy
+ACC-1238,Pixel Systems AB,Nordics,Finland,Partner / MSP,Backup & Recovery,9000,150,92,61,-17.9,0,0,10,neutral,True,22,2027-05-14,144,champion_left
+ACC-1239,Terra Energy S.p.A.,Middle East,Saudi Arabia,Direct,Endpoint Protection,12000,150,120,107,-1.2,6,0,8,positive,False,35,2027-11-05,319,healthy
+ACC-1240,Atlas Logistics S.p.A.,Middle East,Egypt,Direct,Identity Security,60000,1000,864,494,0.4,2,0,6,positive,False,35,2027-09-02,255,healthy
+ACC-1241,Rivo Mobility GmbH,UK & Ireland,United Kingdom,Distributor,Identity Security,20000,250,155,128,-8.6,1,0,10,neutral,True,43,2027-10-15,298,champion_left
+ACC-1242,Kappa Finance GmbH,UK & Ireland,Ireland,Direct,Backup & Recovery,20000,250,54,41,-5.9,1,0,10,neutral,False,21,2027-03-26,95,low_deployment
+ACC-1243,Atlas Media GmbH,UK & Ireland,Ireland,Direct,Backup & Recovery,80000,1000,842,760,-55.9,4,0,4,neutral,False,136,2027-03-30,99,silent_churn
+ACC-1244,Nova Telecom SAS,Middle East,Saudi Arabia,Partner / MSP,Backup & Recovery,7500,50,45,27,-51.9,4,0,5,negative,False,184,2027-01-15,25,silent_churn
+ACC-1245,Atlas Mobility S.L.,Middle East,UAE,Partner / MSP,Data Governance,12000,150,131,115,-2.1,2,0,6,positive,False,46,2027-10-26,309,healthy
+ACC-1246,Rivo Insurance SAS,UK & Ireland,Ireland,Distributor,Backup & Recovery,37500,250,59,52,-12.2,3,0,8,negative,False,41,2027-06-25,186,low_deployment
+ACC-1247,Terra Energy S.L.,UK & Ireland,Ireland,Direct,Backup & Recovery,120000,1000,991,534,38.9,5,0,10,positive,False,45,2027-01-02,12,expansion
+ACC-1248,Echo Foods S.p.A.,Nordics,Finland,Direct,Identity Security,30000,250,221,175,4.9,6,0,7,neutral,False,33,2027-01-05,15,healthy
+ACC-1249,Gamma Energy AB,Middle East,UAE,Direct,Backup & Recovery,30000,500,371,251,6.4,1,0,6,negative,False,54,2027-07-23,214,healthy
+ACC-1250,Verde Media Ltd,Southern Europe,Portugal,Partner / MSP,Endpoint Protection,12000,100,73,49,-27.2,1,0,10,neutral,True,34,2027-07-25,216,champion_left
+ACC-1251,Cobalt Retail S.L.,Southern Europe,Portugal,Direct,Identity Security,12000,100,87,77,14.2,26,4,6,negative,False,53,2027-06-22,183,support_pain
+ACC-1252,Cobalt Systems S.L.,UK & Ireland,Ireland,Direct,Endpoint Protection,18000,150,58,53,-13.5,6,0,8,positive,False,10,2027-07-23,214,low_deployment
+ACC-1253,Cobalt Mobility Ltd,UK & Ireland,United Kingdom,Partner / MSP,Backup & Recovery,12000,150,145,132,51.2,2,0,9,positive,False,58,2027-05-07,137,expansion
+ACC-1254,Gamma Health Ltd,Nordics,Norway,Partner / MSP,Data Governance,30000,250,199,119,14.6,4,0,8,positive,False,53,2027-09-18,271,healthy
+ACC-1255,Helio Engineering S.L.,Nordics,Sweden,Direct,Endpoint Protection,30000,250,189,122,-35.9,1,0,6,neutral,False,76,2027-01-31,41,silent_churn
+ACC-1256,Kappa Engineering Ltd,UK & Ireland,Ireland,Partner / MSP,Identity Security,18000,150,144,135,27.2,1,0,9,positive,False,28,2027-07-05,196,expansion
+ACC-1257,Echo Media SAS,Middle East,Saudi Arabia,Direct,Data Governance,150000,1000,678,380,10.0,5,0,7,positive,False,5,2027-03-31,100,healthy
+ACC-1258,Terra Systems S.L.,DACH,Austria,Partner / MSP,Endpoint Protection,15000,250,189,157,7.3,0,0,7,neutral,False,35,2027-11-18,332,healthy
+ACC-1259,Rivo Travel Ltd,DACH,Germany,Direct,Endpoint Protection,9000,150,111,94,-25.7,4,0,5,negative,False,111,2027-02-19,60,silent_churn
+ACC-1260,Nord Systems SAS,Nordics,Denmark,Direct,Endpoint Protection,80000,1000,856,560,13.2,3,0,10,neutral,False,59,2027-02-05,46,healthy
+ACC-1261,Lumen Telecom S.p.A.,Middle East,Egypt,Partner / MSP,Backup & Recovery,18000,150,143,126,9.5,2,0,10,neutral,False,33,2027-07-30,221,healthy
+ACC-1262,Pixel Foods S.p.A.,UK & Ireland,United Kingdom,Direct,Endpoint Protection,9000,150,95,75,-25.1,3,0,4,neutral,False,88,2027-02-07,48,silent_churn
+ACC-1263,Faro Health AB,Nordics,Denmark,Partner / MSP,Data Governance,4000,50,30,28,6.6,29,4,3,negative,False,34,2027-10-03,286,support_pain
+ACC-1264,Nova Media BV,Middle East,Egypt,Partner / MSP,Identity Security,60000,500,481,306,2.0,1,0,6,positive,False,28,2027-07-30,221,healthy
+ACC-1265,Delta Finance AB,DACH,Austria,Partner / MSP,Identity Security,9000,150,46,34,0.9,6,0,9,positive,False,54,2027-08-08,230,low_deployment
+ACC-1266,Alto Health S.p.A.,UK & Ireland,Ireland,Direct,Data Governance,150000,1000,984,674,31.4,5,0,10,positive,False,56,2027-11-09,323,expansion
+ACC-1267,Nova Energy Ltd,Middle East,Saudi Arabia,Direct,Data Governance,15000,100,67,55,-9.5,0,0,10,positive,False,11,2027-05-24,154,healthy
+ACC-1268,Lumen Logistics S.L.,UK & Ireland,Ireland,Partner / MSP,Backup & Recovery,18000,150,137,114,2.5,2,0,9,neutral,False,7,2027-06-18,179,healthy
+ACC-1269,Kappa Telecom Ltd,Middle East,Saudi Arabia,Direct,Backup & Recovery,4000,50,47,44,-3.7,3,0,6,positive,False,54,2027-05-07,137,healthy
+ACC-1270,Delta Retail S.p.A.,Middle East,Egypt,Partner / MSP,Endpoint Protection,7500,50,37,33,-51.1,2,0,4,negative,False,156,2027-02-12,53,silent_churn
+ACC-1271,Helio Systems BV,Southern Europe,Italy,Partner / MSP,Backup & Recovery,120000,1000,154,94,0.4,1,0,6,negative,False,42,2027-08-31,253,low_deployment
+ACC-1272,Cobalt Telecom GmbH,DACH,Switzerland,Partner / MSP,Data Governance,3000,50,32,21,-4.2,4,0,8,neutral,False,33,2027-04-08,108,healthy
+ACC-1273,Vela Engineering S.L.,UK & Ireland,United Kingdom,Partner / MSP,Data Governance,30000,250,182,103,1.7,6,0,10,negative,False,40,2027-03-23,92,healthy
+ACC-1274,Echo Pharma GmbH,Southern Europe,Portugal,Partner / MSP,Identity Security,37500,250,82,55,-4.2,4,0,8,neutral,False,20,2027-06-13,174,low_deployment
+ACC-1275,Pixel Pharma GmbH,Middle East,Saudi Arabia,Partner / MSP,Endpoint Protection,15000,100,96,49,39.4,4,0,9,positive,False,13,2027-04-01,101,expansion
+ACC-1276,Blue Engineering AB,Southern Europe,Spain,Direct,Backup & Recovery,3000,50,30,25,-37.6,5,0,6,negative,False,121,2027-03-17,86,silent_churn
+ACC-1277,Gamma Systems SAS,Southern Europe,Spain,Partner / MSP,Data Governance,2000,25,24,20,-51.3,5,0,6,neutral,False,155,2027-01-27,37,silent_churn
+ACC-1278,Atlas Engineering SAS,Southern Europe,Italy,Direct,Identity Security,80000,1000,819,561,2.6,22,3,4,negative,False,43,2027-08-14,236,support_pain
+ACC-1279,Vela Mobility Ltd,Middle East,Egypt,Partner / MSP,Endpoint Protection,7500,50,45,23,13.2,2,0,8,negative,False,33,2027-07-22,213,healthy
+ACC-1280,Rivo Systems S.p.A.,Southern Europe,Spain,Direct,Endpoint Protection,4000,50,47,25,-17.9,6,0,8,neutral,True,37,2027-10-11,294,champion_left
+ACC-1281,Gamma Engineering Ltd,Middle East,UAE,Partner / MSP,Endpoint Protection,6000,50,18,15,-11.5,3,0,10,negative,False,51,2027-02-08,49,low_deployment
+ACC-1282,Kappa Telecom SAS,Southern Europe,Portugal,Distributor,Backup & Recovery,150000,1000,631,561,-8.6,6,0,8,positive,False,57,2027-08-10,232,healthy
+ACC-1283,Gamma Media Ltd,Nordics,Sweden,Direct,Endpoint Protection,6000,100,44,36,4.4,2,0,10,neutral,False,14,2027-01-25,35,low_deployment
+ACC-1284,Helio Telecom AB,Nordics,Denmark,Direct,Backup & Recovery,6000,50,31,22,-32.9,0,0,6,neutral,False,91,2027-01-22,32,silent_churn
+ACC-1285,Rivo Mobility S.p.A.,DACH,Austria,Partner / MSP,Identity Security,6000,100,36,23,-11.6,2,0,8,positive,False,27,2027-10-31,314,low_deployment
+ACC-1286,Verde Foods GmbH,UK & Ireland,Ireland,Partner / MSP,Endpoint Protection,3000,50,32,25,-8.6,4,0,7,neutral,False,57,2027-05-27,157,healthy
+ACC-1287,Helio Foods Ltd,UK & Ireland,United Kingdom,Partner / MSP,Backup & Recovery,6000,50,40,23,5.6,1,0,6,positive,False,47,2027-09-26,279,healthy
+ACC-1288,Nord Labs BV,Southern Europe,Spain,Partner / MSP,Backup & Recovery,60000,500,432,406,12.8,2,0,6,positive,False,60,2027-11-28,342,healthy
+ACC-1289,Kappa Media S.L.,UK & Ireland,United Kingdom,Distributor,Endpoint Protection,37500,250,206,160,-33.9,0,0,5,negative,False,77,2027-02-18,59,silent_churn
+ACC-1290,Atlas Foods AB,Nordics,Sweden,Direct,Identity Security,30000,250,172,130,-1.5,19,4,3,negative,False,29,2027-09-23,276,support_pain
+ACC-1291,Faro Telecom Ltd,UK & Ireland,United Kingdom,Direct,Identity Security,20000,250,74,39,-11.8,5,0,10,negative,False,32,2027-03-15,84,low_deployment
+ACC-1292,Helio Mobility S.L.,Southern Europe,Spain,Partner / MSP,Identity Security,22500,150,108,55,8.6,6,0,8,positive,False,17,2027-02-23,64,healthy
+ACC-1293,Lumen Health S.p.A.,Middle East,UAE,Direct,Data Governance,3000,50,11,7,2.0,3,0,7,neutral,False,43,2027-08-28,250,low_deployment
+ACC-1294,Helio Telecom BV,Southern Europe,Spain,Direct,Endpoint Protection,12000,150,134,113,-48.6,6,0,6,negative,False,133,2027-02-05,46,silent_churn
+ACC-1295,Vela Insurance BV,Nordics,Sweden,Direct,Identity Security,15000,250,195,136,-41.9,0,0,4,negative,False,155,2027-01-11,21,silent_churn
+ACC-1296,Faro Health GmbH,Nordics,Norway,Partner / MSP,Data Governance,15000,250,218,166,12.6,3,0,9,positive,False,37,2027-02-26,67,healthy
+ACC-1297,Sole Retail AB,Southern Europe,Italy,Partner / MSP,Identity Security,12000,150,142,99,-7.7,2,0,7,neutral,False,12,2027-02-15,56,healthy
+ACC-1298,Rivo Foods SAS,Nordics,Finland,Direct,Identity Security,2000,25,2,1,-8.8,5,0,7,positive,False,14,2027-04-01,101,low_deployment
+ACC-1299,Cobalt Labs GmbH,UK & Ireland,United Kingdom,Partner / MSP,Backup & Recovery,30000,250,151,115,2.4,3,0,10,neutral,False,43,2027-09-09,262,healthy
