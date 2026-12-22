@@ -6,7 +6,7 @@ All data in this project is **simulated**. Companies, people and numbers are fic
 
 ## Live app
 
-**[healthy-handoff-hub.lovable.app](https://healthy-handoff-hub.lovable.app)** is the full product version, built with Lovable: a portfolio overview, the handover queue, account pages, a live run of the agent, and the handover email workflow (routing to the right CSM, outbox, reminders and escalations). It reads its data straight from `data/accounts.csv` in this repository and applies the same agent rules.
+**[healthy-handoff-hub.lovable.app](https://healthy-handoff-hub.lovable.app)** is the full product version, built with Lovable: a portfolio overview, the handover queue, account pages, a live run of the agent, and the handover email workflow (routing to the right CSM, outbox, reminders and escalations). It applies the same agent rules to the same simulated data. Its code is in [healthy-handoff-hub](https://github.com/mayasamantha-arch/healthy-handoff-hub).
 
 This repository holds the agent logic in Python, the simulated data, and a simple technical demo ([GitHub Pages](https://mayasamantha-arch.github.io/scaled-cs-agent/)).
 
