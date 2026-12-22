@@ -6,13 +6,19 @@ Works in two modes:
 - Without an API key: uses built-in email templates (free, runs anywhere).
 - With ANTHROPIC_API_KEY set: Claude writes a personalised email and a CSM handover brief.
 
-Run:  python agent.py
-Outputs: output/agent_results.csv and output/human_handover.md
+Run:  python agent.py            (auto-send handovers to the assigned CSM)
+      python agent.py --review   (keep handover emails as drafts for review)
+Outputs: output/agent_results.csv, output/human_handover.md,
+         output/outbox.csv, output/handover_emails.md, output/csm_team.csv
+Handover emails are simulated: nothing is really sent.
 """
 
 import csv
 import os
+import sys
 from pathlib import Path
+
+from handover import CS_MANAGER, CSM_TEAM, SLA_DAYS, run_handovers
 
 HUMAN_ARR_THRESHOLD = 30000   # large accounts at risk always get a human
 MODEL = "claude-sonnet-5-5"
@@ -178,35 +184,68 @@ def main():
 
         email = draft_email(client, a, action) if owner == "Agent" else ""
         if owner == "Human CSM":
-            handovers.append((a, score, reasons, handover_brief(client, a, score, reasons)))
+            handovers.append((a, score, reasons, handover_brief(client, a, score, reasons), seg, action))
 
         results.append({
             "account_id": a["account_id"], "company_name": a["company_name"],
             "region": a["region"], "arr_eur": a["arr_eur"], "health_score": score,
             "segment": seg, "next_action": action, "owner": owner,
-            "human_reasons": "; ".join(reasons), "draft_email": email,
+            "human_reasons": "; ".join(reasons), "assigned_csm": "", "draft_email": email,
             "planted_pattern": a["planted_pattern"],
         })
 
-    Path("output").mkdir(exist_ok=True)
-    with open("output/agent_results.csv", "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=results[0].keys())
-        writer.writeheader()
-        writer.writerows(results)
+    # Route every handover to a CSM and "send" the email (simulated)
+    auto_send = "--review" not in sys.argv
+    outbox, emails, load = run_handovers(
+        [(a, score, seg, reasons, action) for a, score, reasons, _, seg, action in handovers],
+        auto_send=auto_send)
+    csm_by_account = {o["account_id"]: o["assigned_csm"] for o in outbox}
+    for r in results:
+        r["assigned_csm"] = csm_by_account.get(r["account_id"], "")
 
-    handovers.sort(key=lambda h: (h[1], -h[0]["arr_eur"]))
+    Path("output").mkdir(exist_ok=True)
+    write_csv("output/agent_results.csv", results)
+    write_csv("output/outbox.csv", outbox)
+    write_csv("output/csm_team.csv", [
+        {"name": c["name"], "email": c["email"], "regions": ", ".join(c["regions"]),
+         "languages": ", ".join(c["languages"]), "open_handovers": load[c["email"]]}
+        for c in CSM_TEAM] + [
+        {"name": CS_MANAGER["name"], "email": CS_MANAGER["email"], "regions": "All (escalations)",
+         "languages": "English", "open_handovers": ""}])
+
+    ordered = sorted(handovers, key=lambda h: (h[1], -h[0]["arr_eur"]))
     with open("output/human_handover.md", "w", encoding="utf-8") as f:
         f.write("# Accounts that need a human CSM\n\n")
-        for a, score, reasons, brief in handovers:
+        for a, score, reasons, brief, _, _ in ordered:
             f.write(f"## {a['company_name']} ({a['account_id']})\n\n")
             f.write(f"- Health: {score}/100, ARR EUR {a['arr_eur']:,}, renewal {a['renewal_date']}\n")
+            f.write(f"- Assigned CSM: {csm_by_account[a['account_id']]}\n")
             f.write(f"- Why: {'; '.join(reasons)}\n\n{brief}\n\n")
+
+    with open("output/handover_emails.md", "w", encoding="utf-8") as f:
+        f.write("# Handover emails (simulated: no real emails are sent)\n\n")
+        for csm, subject, body, status in emails:
+            f.write(f"## {subject}\n\n**To:** {csm['name']} <{csm['email']}>  \n**Status:** {status}\n\n")
+            f.write("```\n" + body + "\n```\n\n")
 
     agent_count = sum(r["owner"] == "Agent" for r in results)
     print(f"{len(results)} accounts processed: {agent_count} handled by the agent, "
           f"{len(handovers)} handed to a human CSM.")
-    print("See output/agent_results.csv and output/human_handover.md")
+    if auto_send:
+        acked = sum(o["acknowledged_within_sla"] is True for o in outbox)
+        escalated = sum(o["status"] == "Escalated" for o in outbox)
+        print(f"Handover emails sent: {len(outbox)} | acknowledged within {SLA_DAYS} days: "
+              f"{acked} ({acked / len(outbox):.0%}) | escalated to {CS_MANAGER['name']}: {escalated}")
+    else:
+        print(f"Review mode: {len(outbox)} handover emails waiting as drafts.")
+    print("See the output/ folder.")
 
+
+def write_csv(path, rows):
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=rows[0].keys())
+        writer.writeheader()
+        writer.writerows(rows)
 
 if __name__ == "__main__":
     main()

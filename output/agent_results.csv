@@ -1,717 +1,717 @@
-account_id,company_name,region,arr_eur,health_score,segment,next_action,owner,human_reasons,draft_email,planted_pattern
-ACC-1000,Echo Mobility Ltd,Southern Europe,60000,90,Healthy,Renewal prep,Agent,,"Hi team at Echo Mobility Ltd,
+account_id,company_name,region,arr_eur,health_score,segment,next_action,owner,human_reasons,assigned_csm,draft_email,planted_pattern
+ACC-1000,Echo Mobility Ltd,Southern Europe,60000,90,Healthy,Renewal prep,Agent,,,"Hi team at Echo Mobility Ltd,
 
 Your renewal is coming up on 2027-01-16. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1001,Nord Retail Ltd,UK & Ireland,30000,100,Healthy,Adoption tips,Agent,,"Hi team at Nord Retail Ltd,
+ACC-1001,Nord Retail Ltd,UK & Ireland,30000,100,Healthy,Adoption tips,Agent,,,"Hi team at Nord Retail Ltd,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1002,Alto Logistics SAS,DACH,6000,75,Healthy,Adoption tips,Human CSM,main champion has left,,champion_left
-ACC-1003,Orbit Media SAS,Southern Europe,60000,75,Healthy,Deployment push,Agent,,"Hi team at Orbit Media SAS,
+ACC-1002,Alto Logistics SAS,DACH,6000,75,Healthy,Adoption tips,Human CSM,main champion has left,Lukas Weber,,champion_left
+ACC-1003,Orbit Media SAS,Southern Europe,60000,75,Healthy,Deployment push,Agent,,,"Hi team at Orbit Media SAS,
 
 You have 345 of 1000 Data Governance licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1004,Gamma Travel SAS,Nordics,40000,90,Healthy,Adoption tips,Agent,,"Hi team at Gamma Travel SAS,
+ACC-1004,Gamma Travel SAS,Nordics,40000,90,Healthy,Adoption tips,Agent,,,"Hi team at Gamma Travel SAS,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1005,Lumen Media GmbH,Nordics,6000,90,Healthy,Adoption tips,Agent,,"Hi team at Lumen Media GmbH,
+ACC-1005,Lumen Media GmbH,Nordics,6000,90,Healthy,Adoption tips,Agent,,,"Hi team at Lumen Media GmbH,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1006,Nova Pharma SAS,Southern Europe,40000,100,Healthy,Adoption tips,Agent,,"Hi team at Nova Pharma SAS,
+ACC-1006,Nova Pharma SAS,Southern Europe,40000,100,Healthy,Adoption tips,Agent,,,"Hi team at Nova Pharma SAS,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1007,Orbit Media BV,DACH,15000,50,Watch,Re-engagement,Agent,,"Hi team at Orbit Media BV,
+ACC-1007,Orbit Media BV,DACH,15000,50,Watch,Re-engagement,Agent,,,"Hi team at Orbit Media BV,
 
 We noticed usage of Backup & Recovery has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1008,Faro Insurance S.p.A.,Middle East,9000,45,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,,support_pain
-ACC-1009,Verde Energy S.p.A.,Middle East,15000,75,Healthy,Adoption tips,Human CSM,main champion has left,,champion_left
-ACC-1010,Cobalt Energy AB,Middle East,4000,90,Healthy,Adoption tips,Agent,,"Hi team at Cobalt Energy AB,
+ACC-1008,Faro Insurance S.p.A.,Middle East,9000,45,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,Omar Haddad,,support_pain
+ACC-1009,Verde Energy S.p.A.,Middle East,15000,75,Healthy,Adoption tips,Human CSM,main champion has left,Omar Haddad,,champion_left
+ACC-1010,Cobalt Energy AB,Middle East,4000,90,Healthy,Adoption tips,Agent,,,"Hi team at Cobalt Energy AB,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1011,Nord Insurance BV,UK & Ireland,150000,65,Watch,Deployment push,Human CSM,"high value (EUR 150,000) and not healthy",,low_deployment
-ACC-1012,Faro Engineering Ltd,UK & Ireland,7500,80,Healthy,Adoption tips,Agent,,"Hi team at Faro Engineering Ltd,
+ACC-1011,Nord Insurance BV,UK & Ireland,150000,65,Watch,Deployment push,Human CSM,"high value (EUR 150,000) and not healthy",Aoife Byrne,,low_deployment
+ACC-1012,Faro Engineering Ltd,UK & Ireland,7500,80,Healthy,Adoption tips,Agent,,,"Hi team at Faro Engineering Ltd,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1013,Faro Pharma SAS,UK & Ireland,22500,45,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,,support_pain
-ACC-1014,Alto Engineering S.p.A.,DACH,1500,100,Healthy,Adoption tips,Agent,,"Hi team at Alto Engineering S.p.A.,
+ACC-1013,Faro Pharma SAS,UK & Ireland,22500,45,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,Aoife Byrne,,support_pain
+ACC-1014,Alto Engineering S.p.A.,DACH,1500,100,Healthy,Adoption tips,Agent,,,"Hi team at Alto Engineering S.p.A.,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1015,Nord Energy S.L.,UK & Ireland,2000,100,Healthy,Adoption tips,Agent,,"Hi team at Nord Energy S.L.,
+ACC-1015,Nord Energy S.L.,UK & Ireland,2000,100,Healthy,Adoption tips,Agent,,,"Hi team at Nord Energy S.L.,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1016,Alto Travel S.p.A.,Nordics,60000,80,Healthy,Adoption tips,Agent,,"Hi team at Alto Travel S.p.A.,
+ACC-1016,Alto Travel S.p.A.,Nordics,60000,80,Healthy,Adoption tips,Agent,,,"Hi team at Alto Travel S.p.A.,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1017,Faro Health S.L.,Nordics,15000,80,Healthy,Adoption tips,Agent,,"Hi team at Faro Health S.L.,
+ACC-1017,Faro Health S.L.,Nordics,15000,80,Healthy,Adoption tips,Agent,,,"Hi team at Faro Health S.L.,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1018,Lumen Pharma S.L.,DACH,60000,90,Healthy,Adoption tips,Agent,,"Hi team at Lumen Pharma S.L.,
+ACC-1018,Lumen Pharma S.L.,DACH,60000,90,Healthy,Adoption tips,Agent,,,"Hi team at Lumen Pharma S.L.,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1019,Vela Systems BV,Middle East,9000,50,Watch,Re-engagement,Human CSM,main champion has left,,champion_left
-ACC-1020,Nova Health SAS,DACH,40000,55,Watch,Support recovery,Human CSM,"high value (EUR 40,000) and not healthy; open P1 tickets and negative sentiment",,support_pain
-ACC-1021,Kappa Energy Ltd,UK & Ireland,3000,90,Healthy,Adoption tips,Agent,,"Hi team at Kappa Energy Ltd,
+ACC-1019,Vela Systems BV,Middle East,9000,50,Watch,Re-engagement,Human CSM,main champion has left,Omar Haddad,,champion_left
+ACC-1020,Nova Health SAS,DACH,40000,55,Watch,Support recovery,Human CSM,"high value (EUR 40,000) and not healthy; open P1 tickets and negative sentiment",Lukas Weber,,support_pain
+ACC-1021,Kappa Energy Ltd,UK & Ireland,3000,90,Healthy,Adoption tips,Agent,,,"Hi team at Kappa Energy Ltd,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1022,Terra Health AB,DACH,60000,100,Healthy,Adoption tips,Agent,,"Hi team at Terra Health AB,
+ACC-1022,Terra Health AB,DACH,60000,100,Healthy,Adoption tips,Agent,,,"Hi team at Terra Health AB,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1023,Delta Systems GmbH,Southern Europe,37500,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,,expansion
-ACC-1024,Nova Foods S.L.,Middle East,30000,50,Watch,Re-engagement,Human CSM,"high value (EUR 30,000) and not healthy",,silent_churn
-ACC-1025,Kappa Pharma S.L.,Nordics,12000,65,Watch,Deployment push,Agent,,"Hi team at Kappa Pharma S.L.,
+ACC-1023,Delta Systems GmbH,Southern Europe,37500,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,Giulia Ferri,,expansion
+ACC-1024,Nova Foods S.L.,Middle East,30000,50,Watch,Re-engagement,Human CSM,"high value (EUR 30,000) and not healthy",Omar Haddad,,silent_churn
+ACC-1025,Kappa Pharma S.L.,Nordics,12000,65,Watch,Deployment push,Agent,,,"Hi team at Kappa Pharma S.L.,
 
 You have 47 of 150 Identity Security licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1026,Cobalt Finance S.p.A.,UK & Ireland,2000,90,Healthy,Adoption tips,Agent,,"Hi team at Cobalt Finance S.p.A.,
+ACC-1026,Cobalt Finance S.p.A.,UK & Ireland,2000,90,Healthy,Adoption tips,Agent,,,"Hi team at Cobalt Finance S.p.A.,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1027,Echo Finance BV,Southern Europe,4000,50,Watch,Re-engagement,Agent,,"Hi team at Echo Finance BV,
+ACC-1027,Echo Finance BV,Southern Europe,4000,50,Watch,Re-engagement,Agent,,,"Hi team at Echo Finance BV,
 
 We noticed usage of Data Governance has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1028,Kappa Foods S.L.,UK & Ireland,18000,100,Healthy,Adoption tips,Agent,,"Hi team at Kappa Foods S.L.,
+ACC-1028,Kappa Foods S.L.,UK & Ireland,18000,100,Healthy,Adoption tips,Agent,,,"Hi team at Kappa Foods S.L.,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1029,Atlas Finance BV,UK & Ireland,7500,100,Healthy,Adoption tips,Agent,,"Hi team at Atlas Finance BV,
+ACC-1029,Atlas Finance BV,UK & Ireland,7500,100,Healthy,Adoption tips,Agent,,,"Hi team at Atlas Finance BV,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1030,Cobalt Logistics GmbH,Middle East,9000,75,Healthy,Deployment push,Agent,,"Hi team at Cobalt Logistics GmbH,
+ACC-1030,Cobalt Logistics GmbH,Middle East,9000,75,Healthy,Deployment push,Agent,,,"Hi team at Cobalt Logistics GmbH,
 
 You have 62 of 150 Data Governance licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1031,Nord Systems BV,UK & Ireland,3000,100,Expansion,Expansion offer,Agent,,"Hi team at Nord Systems BV,
+ACC-1031,Nord Systems BV,UK & Ireland,3000,100,Expansion,Expansion offer,Agent,,,"Hi team at Nord Systems BV,
 
 Your team is getting great results with Endpoint Protection: usage is up 30.4% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1032,Kappa Energy BV,Nordics,60000,90,Healthy,Adoption tips,Agent,,"Hi team at Kappa Energy BV,
+ACC-1032,Kappa Energy BV,Nordics,60000,90,Healthy,Adoption tips,Agent,,,"Hi team at Kappa Energy BV,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1033,Orbit Foods Ltd,UK & Ireland,9000,75,Healthy,Adoption tips,Human CSM,main champion has left,,champion_left
-ACC-1034,Atlas Pharma S.L.,Middle East,22500,100,Expansion,Expansion offer,Agent,,"Hi team at Atlas Pharma S.L.,
+ACC-1033,Orbit Foods Ltd,UK & Ireland,9000,75,Healthy,Adoption tips,Human CSM,main champion has left,Aoife Byrne,,champion_left
+ACC-1034,Atlas Pharma S.L.,Middle East,22500,100,Expansion,Expansion offer,Agent,,,"Hi team at Atlas Pharma S.L.,
 
 Your team is getting great results with Endpoint Protection: usage is up 24.8% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1035,Faro Insurance GmbH,Southern Europe,150000,75,Healthy,Deployment push,Agent,,"Hi team at Faro Insurance GmbH,
+ACC-1035,Faro Insurance GmbH,Southern Europe,150000,75,Healthy,Deployment push,Agent,,,"Hi team at Faro Insurance GmbH,
 
 You have 437 of 1000 Endpoint Protection licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1036,Nord Health GmbH,DACH,60000,90,Healthy,Adoption tips,Agent,,"Hi team at Nord Health GmbH,
+ACC-1036,Nord Health GmbH,DACH,60000,90,Healthy,Adoption tips,Agent,,,"Hi team at Nord Health GmbH,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1037,Alto Foods S.p.A.,DACH,30000,50,Watch,Re-engagement,Human CSM,"high value (EUR 30,000) and not healthy",,silent_churn
-ACC-1038,Verde Telecom S.p.A.,DACH,30000,90,Healthy,Adoption tips,Agent,,"Hi team at Verde Telecom S.p.A.,
+ACC-1037,Alto Foods S.p.A.,DACH,30000,50,Watch,Re-engagement,Human CSM,"high value (EUR 30,000) and not healthy",Lukas Weber,,silent_churn
+ACC-1038,Verde Telecom S.p.A.,DACH,30000,90,Healthy,Adoption tips,Agent,,,"Hi team at Verde Telecom S.p.A.,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1039,Vela Logistics SAS,UK & Ireland,75000,90,Healthy,Adoption tips,Agent,,"Hi team at Vela Logistics SAS,
+ACC-1039,Vela Logistics SAS,UK & Ireland,75000,90,Healthy,Adoption tips,Agent,,,"Hi team at Vela Logistics SAS,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1040,Nord Health Ltd,Southern Europe,30000,100,Healthy,Adoption tips,Agent,,"Hi team at Nord Health Ltd,
+ACC-1040,Nord Health Ltd,Southern Europe,30000,100,Healthy,Adoption tips,Agent,,,"Hi team at Nord Health Ltd,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1041,Helio Mobility BV,Southern Europe,22500,90,Healthy,Adoption tips,Agent,,"Hi team at Helio Mobility BV,
+ACC-1041,Helio Mobility BV,Southern Europe,22500,90,Healthy,Adoption tips,Agent,,,"Hi team at Helio Mobility BV,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1042,Orbit Energy S.p.A.,Nordics,15000,70,Healthy,Adoption tips,Agent,,"Hi team at Orbit Energy S.p.A.,
+ACC-1042,Orbit Energy S.p.A.,Nordics,15000,70,Healthy,Adoption tips,Agent,,,"Hi team at Orbit Energy S.p.A.,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1043,Delta Finance Ltd,Southern Europe,22500,75,Healthy,Deployment push,Agent,,"Hi team at Delta Finance Ltd,
+ACC-1043,Delta Finance Ltd,Southern Europe,22500,75,Healthy,Deployment push,Agent,,,"Hi team at Delta Finance Ltd,
 
 You have 63 of 150 Identity Security licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1044,Blue Travel GmbH,DACH,1500,40,At risk,Re-engagement,Human CSM,at risk with renewal in 49 days,,silent_churn
-ACC-1045,Cobalt Retail GmbH,Southern Europe,3000,50,Watch,Re-engagement,Agent,,"Hi team at Cobalt Retail GmbH,
+ACC-1044,Blue Travel GmbH,DACH,1500,40,At risk,Re-engagement,Human CSM,at risk with renewal in 49 days,Lukas Weber,,silent_churn
+ACC-1045,Cobalt Retail GmbH,Southern Europe,3000,50,Watch,Re-engagement,Agent,,,"Hi team at Cobalt Retail GmbH,
 
 We noticed usage of Endpoint Protection has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1046,Faro Labs GmbH,DACH,2000,50,Watch,Re-engagement,Agent,,"Hi team at Faro Labs GmbH,
+ACC-1046,Faro Labs GmbH,DACH,2000,50,Watch,Re-engagement,Agent,,,"Hi team at Faro Labs GmbH,
 
 We noticed usage of Endpoint Protection has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1047,Helio Insurance S.p.A.,Middle East,75000,90,Healthy,Adoption tips,Agent,,"Hi team at Helio Insurance S.p.A.,
+ACC-1047,Helio Insurance S.p.A.,Middle East,75000,90,Healthy,Adoption tips,Agent,,,"Hi team at Helio Insurance S.p.A.,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1048,Kappa Labs AB,Middle East,37500,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 49 days; high value (EUR 37,500) and not healthy",,silent_churn
-ACC-1049,Vela Engineering AB,Middle East,40000,100,Healthy,Adoption tips,Agent,,"Hi team at Vela Engineering AB,
+ACC-1048,Kappa Labs AB,Middle East,37500,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 49 days; high value (EUR 37,500) and not healthy",Omar Haddad,,silent_churn
+ACC-1049,Vela Engineering AB,Middle East,40000,100,Healthy,Adoption tips,Agent,,,"Hi team at Vela Engineering AB,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1050,Atlas Logistics S.L.,UK & Ireland,37500,45,Watch,Support recovery,Human CSM,"high value (EUR 37,500) and not healthy; open P1 tickets and negative sentiment",,support_pain
-ACC-1051,Terra Systems AB,Nordics,9000,50,Watch,Re-engagement,Agent,,"Hi team at Terra Systems AB,
+ACC-1050,Atlas Logistics S.L.,UK & Ireland,37500,45,Watch,Support recovery,Human CSM,"high value (EUR 37,500) and not healthy; open P1 tickets and negative sentiment",Aoife Byrne,,support_pain
+ACC-1051,Terra Systems AB,Nordics,9000,50,Watch,Re-engagement,Agent,,,"Hi team at Terra Systems AB,
 
 We noticed usage of Backup & Recovery has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1052,Vela Energy SAS,DACH,150000,100,Healthy,Adoption tips,Agent,,"Hi team at Vela Energy SAS,
+ACC-1052,Vela Energy SAS,DACH,150000,100,Healthy,Adoption tips,Agent,,,"Hi team at Vela Energy SAS,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1053,Gamma Pharma BV,Southern Europe,6000,90,Healthy,Adoption tips,Agent,,"Hi team at Gamma Pharma BV,
+ACC-1053,Gamma Pharma BV,Southern Europe,6000,90,Healthy,Adoption tips,Agent,,,"Hi team at Gamma Pharma BV,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1054,Sole Mobility S.L.,Southern Europe,150000,60,Watch,Re-engagement,Human CSM,"high value (EUR 150,000) and not healthy",,silent_churn
-ACC-1055,Pixel Foods Ltd,DACH,120000,65,Watch,Adoption tips,Human CSM,"high value (EUR 120,000) and not healthy; main champion has left",,champion_left
-ACC-1056,Lumen Pharma Ltd,Middle East,18000,100,Healthy,Adoption tips,Agent,,"Hi team at Lumen Pharma Ltd,
+ACC-1054,Sole Mobility S.L.,Southern Europe,150000,60,Watch,Re-engagement,Human CSM,"high value (EUR 150,000) and not healthy",Tomás Ribeiro,,silent_churn
+ACC-1055,Pixel Foods Ltd,DACH,120000,65,Watch,Adoption tips,Human CSM,"high value (EUR 120,000) and not healthy; main champion has left",Lukas Weber,,champion_left
+ACC-1056,Lumen Pharma Ltd,Middle East,18000,100,Healthy,Adoption tips,Agent,,,"Hi team at Lumen Pharma Ltd,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1057,Sole Media AB,DACH,3000,100,Healthy,Adoption tips,Agent,,"Hi team at Sole Media AB,
+ACC-1057,Sole Media AB,DACH,3000,100,Healthy,Adoption tips,Agent,,,"Hi team at Sole Media AB,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1058,Pixel Logistics S.L.,DACH,120000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,,expansion
-ACC-1059,Helio Energy SAS,DACH,60000,75,Healthy,Renewal prep,Human CSM,main champion has left,,champion_left
-ACC-1060,Faro Finance AB,DACH,9000,90,Healthy,Adoption tips,Agent,,"Hi team at Faro Finance AB,
+ACC-1058,Pixel Logistics S.L.,DACH,120000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,Lukas Weber,,expansion
+ACC-1059,Helio Energy SAS,DACH,60000,75,Healthy,Renewal prep,Human CSM,main champion has left,Lukas Weber,,champion_left
+ACC-1060,Faro Finance AB,DACH,9000,90,Healthy,Adoption tips,Agent,,,"Hi team at Faro Finance AB,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1061,Sole Retail SAS,Nordics,150000,90,Healthy,Adoption tips,Agent,,"Hi team at Sole Retail SAS,
+ACC-1061,Sole Retail SAS,Nordics,150000,90,Healthy,Adoption tips,Agent,,,"Hi team at Sole Retail SAS,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1062,Nord Energy S.p.A.,Southern Europe,8000,85,Healthy,Adoption tips,Human CSM,main champion has left,,champion_left
-ACC-1063,Lumen Media S.L.,Southern Europe,4000,100,Healthy,Renewal prep,Agent,,"Hi team at Lumen Media S.L.,
+ACC-1062,Nord Energy S.p.A.,Southern Europe,8000,85,Healthy,Adoption tips,Human CSM,main champion has left,Giulia Ferri,,champion_left
+ACC-1063,Lumen Media S.L.,Southern Europe,4000,100,Healthy,Renewal prep,Agent,,,"Hi team at Lumen Media S.L.,
 
 Your renewal is coming up on 2027-01-01. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1064,Verde Labs AB,Southern Europe,3000,65,Watch,Deployment push,Agent,,"Hi team at Verde Labs AB,
+ACC-1064,Verde Labs AB,Southern Europe,3000,65,Watch,Deployment push,Agent,,,"Hi team at Verde Labs AB,
 
 You have 7 of 25 Backup & Recovery licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1065,Helio Health Ltd,Middle East,9000,90,Healthy,Adoption tips,Agent,,"Hi team at Helio Health Ltd,
+ACC-1065,Helio Health Ltd,Middle East,9000,90,Healthy,Adoption tips,Agent,,,"Hi team at Helio Health Ltd,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1066,Nord Finance S.L.,Nordics,22500,40,At risk,Re-engagement,Human CSM,at risk with renewal in 73 days,,silent_churn
-ACC-1067,Verde Finance S.L.,UK & Ireland,1500,75,Healthy,Renewal prep,Human CSM,main champion has left,,champion_left
-ACC-1068,Verde Insurance S.L.,Southern Europe,30000,90,Healthy,Renewal prep,Agent,,"Hi team at Verde Insurance S.L.,
+ACC-1066,Nord Finance S.L.,Nordics,22500,40,At risk,Re-engagement,Human CSM,at risk with renewal in 73 days,Freja Lindqvist,,silent_churn
+ACC-1067,Verde Finance S.L.,UK & Ireland,1500,75,Healthy,Renewal prep,Human CSM,main champion has left,Aoife Byrne,,champion_left
+ACC-1068,Verde Insurance S.L.,Southern Europe,30000,90,Healthy,Renewal prep,Agent,,,"Hi team at Verde Insurance S.L.,
 
 Your renewal is coming up on 2027-02-24. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1069,Gamma Pharma GmbH,Middle East,15000,55,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,,support_pain
-ACC-1070,Helio Logistics SAS,Southern Europe,20000,75,Healthy,Adoption tips,Human CSM,main champion has left,,champion_left
-ACC-1071,Kappa Finance AB,Nordics,37500,65,Watch,Deployment push,Human CSM,"high value (EUR 37,500) and not healthy",,low_deployment
-ACC-1072,Kappa Media AB,DACH,80000,90,Healthy,Adoption tips,Agent,,"Hi team at Kappa Media AB,
+ACC-1069,Gamma Pharma GmbH,Middle East,15000,55,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,Omar Haddad,,support_pain
+ACC-1070,Helio Logistics SAS,Southern Europe,20000,75,Healthy,Adoption tips,Human CSM,main champion has left,Tomás Ribeiro,,champion_left
+ACC-1071,Kappa Finance AB,Nordics,37500,65,Watch,Deployment push,Human CSM,"high value (EUR 37,500) and not healthy",Freja Lindqvist,,low_deployment
+ACC-1072,Kappa Media AB,DACH,80000,90,Healthy,Adoption tips,Agent,,,"Hi team at Kappa Media AB,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1073,Nord Health BV,Southern Europe,60000,65,Watch,Deployment push,Human CSM,"high value (EUR 60,000) and not healthy",,low_deployment
-ACC-1074,Alto Media SAS,DACH,9000,80,Healthy,Adoption tips,Agent,,"Hi team at Alto Media SAS,
+ACC-1073,Nord Health BV,Southern Europe,60000,65,Watch,Deployment push,Human CSM,"high value (EUR 60,000) and not healthy",Giulia Ferri,,low_deployment
+ACC-1074,Alto Media SAS,DACH,9000,80,Healthy,Adoption tips,Agent,,,"Hi team at Alto Media SAS,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1075,Cobalt Labs BV,DACH,40000,90,Healthy,Adoption tips,Agent,,"Hi team at Cobalt Labs BV,
+ACC-1075,Cobalt Labs BV,DACH,40000,90,Healthy,Adoption tips,Agent,,,"Hi team at Cobalt Labs BV,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1076,Blue Systems AB,Middle East,60000,100,Healthy,Adoption tips,Agent,,"Hi team at Blue Systems AB,
+ACC-1076,Blue Systems AB,Middle East,60000,100,Healthy,Adoption tips,Agent,,,"Hi team at Blue Systems AB,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1077,Cobalt Media S.p.A.,Nordics,3000,60,Watch,Re-engagement,Agent,,"Hi team at Cobalt Media S.p.A.,
+ACC-1077,Cobalt Media S.p.A.,Nordics,3000,60,Watch,Re-engagement,Agent,,,"Hi team at Cobalt Media S.p.A.,
 
 We noticed usage of Data Governance has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1078,Pixel Finance BV,Southern Europe,30000,75,Healthy,Adoption tips,Human CSM,main champion has left,,champion_left
-ACC-1079,Pixel Health AB,DACH,6000,60,Watch,Re-engagement,Human CSM,main champion has left,,champion_left
-ACC-1080,Cobalt Energy S.p.A.,DACH,18000,50,Watch,Re-engagement,Agent,,"Hi team at Cobalt Energy S.p.A.,
+ACC-1078,Pixel Finance BV,Southern Europe,30000,75,Healthy,Adoption tips,Human CSM,main champion has left,Tomás Ribeiro,,champion_left
+ACC-1079,Pixel Health AB,DACH,6000,60,Watch,Re-engagement,Human CSM,main champion has left,Lukas Weber,,champion_left
+ACC-1080,Cobalt Energy S.p.A.,DACH,18000,50,Watch,Re-engagement,Agent,,,"Hi team at Cobalt Energy S.p.A.,
 
 We noticed usage of Identity Security has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1081,Orbit Health BV,Southern Europe,60000,100,Healthy,Adoption tips,Agent,,"Hi team at Orbit Health BV,
+ACC-1081,Orbit Health BV,Southern Europe,60000,100,Healthy,Adoption tips,Agent,,,"Hi team at Orbit Health BV,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1082,Cobalt Travel BV,Nordics,18000,100,Healthy,Adoption tips,Agent,,"Hi team at Cobalt Travel BV,
+ACC-1082,Cobalt Travel BV,Nordics,18000,100,Healthy,Adoption tips,Agent,,,"Hi team at Cobalt Travel BV,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1083,Sole Media Ltd,Nordics,150000,100,Healthy,Adoption tips,Agent,,"Hi team at Sole Media Ltd,
+ACC-1083,Sole Media Ltd,Nordics,150000,100,Healthy,Adoption tips,Agent,,,"Hi team at Sole Media Ltd,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1084,Kappa Finance Ltd,DACH,80000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,,expansion
-ACC-1085,Alto Logistics S.L.,DACH,120000,100,Healthy,Adoption tips,Agent,,"Hi team at Alto Logistics S.L.,
+ACC-1084,Kappa Finance Ltd,DACH,80000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,Lukas Weber,,expansion
+ACC-1085,Alto Logistics S.L.,DACH,120000,100,Healthy,Adoption tips,Agent,,,"Hi team at Alto Logistics S.L.,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1086,Helio Media Ltd,Middle East,37500,55,Watch,Deployment push,Human CSM,"high value (EUR 37,500) and not healthy",,low_deployment
-ACC-1087,Blue Pharma GmbH,UK & Ireland,9000,55,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,,support_pain
-ACC-1088,Nord Engineering SAS,Southern Europe,60000,80,Healthy,Adoption tips,Agent,,"Hi team at Nord Engineering SAS,
+ACC-1086,Helio Media Ltd,Middle East,37500,55,Watch,Deployment push,Human CSM,"high value (EUR 37,500) and not healthy",Omar Haddad,,low_deployment
+ACC-1087,Blue Pharma GmbH,UK & Ireland,9000,55,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,Aoife Byrne,,support_pain
+ACC-1088,Nord Engineering SAS,Southern Europe,60000,80,Healthy,Adoption tips,Agent,,,"Hi team at Nord Engineering SAS,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1089,Faro Labs S.L.,Nordics,80000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,,expansion
-ACC-1090,Sole Travel BV,DACH,60000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,,expansion
-ACC-1091,Sole Labs Ltd,Nordics,12000,75,Healthy,Adoption tips,Human CSM,main champion has left,,champion_left
-ACC-1092,Kappa Insurance SAS,Middle East,6000,45,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,,support_pain
-ACC-1093,Orbit Labs AB,Middle East,20000,60,Watch,Re-engagement,Agent,,"Hi team at Orbit Labs AB,
+ACC-1089,Faro Labs S.L.,Nordics,80000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,Freja Lindqvist,,expansion
+ACC-1090,Sole Travel BV,DACH,60000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,Lukas Weber,,expansion
+ACC-1091,Sole Labs Ltd,Nordics,12000,75,Healthy,Adoption tips,Human CSM,main champion has left,Freja Lindqvist,,champion_left
+ACC-1092,Kappa Insurance SAS,Middle East,6000,45,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,Omar Haddad,,support_pain
+ACC-1093,Orbit Labs AB,Middle East,20000,60,Watch,Re-engagement,Agent,,,"Hi team at Orbit Labs AB,
 
 We noticed usage of Backup & Recovery has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1094,Faro Media S.L.,DACH,75000,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 26 days; high value (EUR 75,000) and not healthy",,silent_churn
-ACC-1095,Pixel Telecom SAS,UK & Ireland,20000,50,Watch,Re-engagement,Agent,,"Hi team at Pixel Telecom SAS,
+ACC-1094,Faro Media S.L.,DACH,75000,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 26 days; high value (EUR 75,000) and not healthy",Lukas Weber,,silent_churn
+ACC-1095,Pixel Telecom SAS,UK & Ireland,20000,50,Watch,Re-engagement,Agent,,,"Hi team at Pixel Telecom SAS,
 
 We noticed usage of Data Governance has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1096,Atlas Media BV,Nordics,6000,60,Watch,Re-engagement,Human CSM,main champion has left,,champion_left
-ACC-1097,Vela Mobility AB,Middle East,8000,100,Expansion,Expansion offer,Agent,,"Hi team at Vela Mobility AB,
+ACC-1096,Atlas Media BV,Nordics,6000,60,Watch,Re-engagement,Human CSM,main champion has left,Freja Lindqvist,,champion_left
+ACC-1097,Vela Mobility AB,Middle East,8000,100,Expansion,Expansion offer,Agent,,,"Hi team at Vela Mobility AB,
 
 Your team is getting great results with Identity Security: usage is up 45.4% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1098,Gamma Finance AB,Middle East,4000,100,Expansion,Expansion offer,Agent,,"Hi team at Gamma Finance AB,
+ACC-1098,Gamma Finance AB,Middle East,4000,100,Expansion,Expansion offer,Agent,,,"Hi team at Gamma Finance AB,
 
 Your team is getting great results with Data Governance: usage is up 21.8% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1099,Rivo Energy S.L.,Middle East,60000,90,Healthy,Renewal prep,Agent,,"Hi team at Rivo Energy S.L.,
+ACC-1099,Rivo Energy S.L.,Middle East,60000,90,Healthy,Renewal prep,Agent,,,"Hi team at Rivo Energy S.L.,
 
 Your renewal is coming up on 2027-01-30. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1100,Pixel Engineering AB,DACH,120000,60,Watch,Re-engagement,Human CSM,"high value (EUR 120,000) and not healthy",,silent_churn
-ACC-1101,Echo Labs S.p.A.,DACH,60000,90,Healthy,Adoption tips,Agent,,"Hi team at Echo Labs S.p.A.,
+ACC-1100,Pixel Engineering AB,DACH,120000,60,Watch,Re-engagement,Human CSM,"high value (EUR 120,000) and not healthy",Lukas Weber,,silent_churn
+ACC-1101,Echo Labs S.p.A.,DACH,60000,90,Healthy,Adoption tips,Agent,,,"Hi team at Echo Labs S.p.A.,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1102,Sole Insurance GmbH,Southern Europe,15000,100,Healthy,Renewal prep,Agent,,"Hi team at Sole Insurance GmbH,
+ACC-1102,Sole Insurance GmbH,Southern Europe,15000,100,Healthy,Renewal prep,Agent,,,"Hi team at Sole Insurance GmbH,
 
 Your renewal is coming up on 2027-02-24. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1103,Pixel Systems BV,Southern Europe,20000,100,Expansion,Expansion offer,Agent,,"Hi team at Pixel Systems BV,
+ACC-1103,Pixel Systems BV,Southern Europe,20000,100,Expansion,Expansion offer,Agent,,,"Hi team at Pixel Systems BV,
 
 Your team is getting great results with Endpoint Protection: usage is up 44.4% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1104,Lumen Systems AB,UK & Ireland,37500,100,Healthy,Adoption tips,Agent,,"Hi team at Lumen Systems AB,
+ACC-1104,Lumen Systems AB,UK & Ireland,37500,100,Healthy,Adoption tips,Agent,,,"Hi team at Lumen Systems AB,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1105,Nova Mobility GmbH,Middle East,120000,50,Watch,Re-engagement,Human CSM,"high value (EUR 120,000) and not healthy",,silent_churn
-ACC-1106,Verde Energy Ltd,Southern Europe,12000,100,Healthy,Adoption tips,Agent,,"Hi team at Verde Energy Ltd,
+ACC-1105,Nova Mobility GmbH,Middle East,120000,50,Watch,Re-engagement,Human CSM,"high value (EUR 120,000) and not healthy",Omar Haddad,,silent_churn
+ACC-1106,Verde Energy Ltd,Southern Europe,12000,100,Healthy,Adoption tips,Agent,,,"Hi team at Verde Energy Ltd,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1107,Rivo Travel AB,UK & Ireland,40000,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 82 days; high value (EUR 40,000) and not healthy",,silent_churn
-ACC-1108,Faro Travel BV,DACH,12000,65,Watch,Deployment push,Agent,,"Hi team at Faro Travel BV,
+ACC-1107,Rivo Travel AB,UK & Ireland,40000,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 82 days; high value (EUR 40,000) and not healthy",Aoife Byrne,,silent_churn
+ACC-1108,Faro Travel BV,DACH,12000,65,Watch,Deployment push,Agent,,,"Hi team at Faro Travel BV,
 
 You have 51 of 150 Endpoint Protection licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1109,Terra Telecom GmbH,Southern Europe,75000,100,Healthy,Renewal prep,Agent,,"Hi team at Terra Telecom GmbH,
+ACC-1109,Terra Telecom GmbH,Southern Europe,75000,100,Healthy,Renewal prep,Agent,,,"Hi team at Terra Telecom GmbH,
 
 Your renewal is coming up on 2027-02-09. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1110,Cobalt Retail SAS,Middle East,8000,50,Watch,Re-engagement,Human CSM,main champion has left,,champion_left
-ACC-1111,Blue Travel S.p.A.,Middle East,22500,75,Healthy,Deployment push,Agent,,"Hi team at Blue Travel S.p.A.,
+ACC-1110,Cobalt Retail SAS,Middle East,8000,50,Watch,Re-engagement,Human CSM,main champion has left,Omar Haddad,,champion_left
+ACC-1111,Blue Travel S.p.A.,Middle East,22500,75,Healthy,Deployment push,Agent,,,"Hi team at Blue Travel S.p.A.,
 
 You have 27 of 150 Identity Security licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1112,Faro Media GmbH,Southern Europe,150000,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 57 days; high value (EUR 150,000) and not healthy",,silent_churn
-ACC-1113,Vela Mobility SAS,Middle East,8000,100,Healthy,Adoption tips,Agent,,"Hi team at Vela Mobility SAS,
+ACC-1112,Faro Media GmbH,Southern Europe,150000,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 57 days; high value (EUR 150,000) and not healthy",Giulia Ferri,,silent_churn
+ACC-1113,Vela Mobility SAS,Middle East,8000,100,Healthy,Adoption tips,Agent,,,"Hi team at Vela Mobility SAS,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1114,Terra Finance S.p.A.,Middle East,22500,90,Healthy,Adoption tips,Agent,,"Hi team at Terra Finance S.p.A.,
+ACC-1114,Terra Finance S.p.A.,Middle East,22500,90,Healthy,Adoption tips,Agent,,,"Hi team at Terra Finance S.p.A.,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1115,Vela Telecom Ltd,DACH,15000,80,Healthy,Adoption tips,Agent,,"Hi team at Vela Telecom Ltd,
+ACC-1115,Vela Telecom Ltd,DACH,15000,80,Healthy,Adoption tips,Agent,,,"Hi team at Vela Telecom Ltd,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1116,Helio Engineering BV,DACH,4000,100,Expansion,Expansion offer,Agent,,"Hi team at Helio Engineering BV,
+ACC-1116,Helio Engineering BV,DACH,4000,100,Expansion,Expansion offer,Agent,,,"Hi team at Helio Engineering BV,
 
 Your team is getting great results with Data Governance: usage is up 52.1% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1117,Gamma Labs Ltd,Middle East,6000,60,Watch,Re-engagement,Agent,,"Hi team at Gamma Labs Ltd,
+ACC-1117,Gamma Labs Ltd,Middle East,6000,60,Watch,Re-engagement,Agent,,,"Hi team at Gamma Labs Ltd,
 
 We noticed usage of Data Governance has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1118,Alto Media Ltd,Southern Europe,7500,100,Expansion,Expansion offer,Agent,,"Hi team at Alto Media Ltd,
+ACC-1118,Alto Media Ltd,Southern Europe,7500,100,Expansion,Expansion offer,Agent,,,"Hi team at Alto Media Ltd,
 
 Your team is getting great results with Backup & Recovery: usage is up 43.1% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1119,Sole Retail S.p.A.,Nordics,15000,100,Expansion,Expansion offer,Agent,,"Hi team at Sole Retail S.p.A.,
+ACC-1119,Sole Retail S.p.A.,Nordics,15000,100,Expansion,Expansion offer,Agent,,,"Hi team at Sole Retail S.p.A.,
 
 Your team is getting great results with Data Governance: usage is up 35.0% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1120,Verde Logistics BV,Middle East,40000,60,Watch,Re-engagement,Human CSM,"high value (EUR 40,000) and not healthy",,silent_churn
-ACC-1121,Blue Health AB,UK & Ireland,1500,90,Healthy,Adoption tips,Agent,,"Hi team at Blue Health AB,
+ACC-1120,Verde Logistics BV,Middle East,40000,60,Watch,Re-engagement,Human CSM,"high value (EUR 40,000) and not healthy",Omar Haddad,,silent_churn
+ACC-1121,Blue Health AB,UK & Ireland,1500,90,Healthy,Adoption tips,Agent,,,"Hi team at Blue Health AB,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1122,Orbit Pharma SAS,Middle East,30000,90,Healthy,Adoption tips,Agent,,"Hi team at Orbit Pharma SAS,
+ACC-1122,Orbit Pharma SAS,Middle East,30000,90,Healthy,Adoption tips,Agent,,,"Hi team at Orbit Pharma SAS,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1123,Lumen Insurance GmbH,Southern Europe,75000,75,Healthy,Deployment push,Agent,,"Hi team at Lumen Insurance GmbH,
+ACC-1123,Lumen Insurance GmbH,Southern Europe,75000,75,Healthy,Deployment push,Agent,,,"Hi team at Lumen Insurance GmbH,
 
 You have 132 of 500 Data Governance licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1124,Helio Logistics BV,Nordics,12000,75,Healthy,Deployment push,Agent,,"Hi team at Helio Logistics BV,
+ACC-1124,Helio Logistics BV,Nordics,12000,75,Healthy,Deployment push,Agent,,,"Hi team at Helio Logistics BV,
 
 You have 25 of 150 Identity Security licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1125,Faro Systems BV,Nordics,120000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,,expansion
-ACC-1126,Blue Mobility BV,Middle East,12000,65,Watch,Deployment push,Agent,,"Hi team at Blue Mobility BV,
+ACC-1125,Faro Systems BV,Nordics,120000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,Freja Lindqvist,,expansion
+ACC-1126,Blue Mobility BV,Middle East,12000,65,Watch,Deployment push,Agent,,,"Hi team at Blue Mobility BV,
 
 You have 21 of 100 Identity Security licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1127,Sole Health S.p.A.,Southern Europe,37500,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 47 days; high value (EUR 37,500) and not healthy",,silent_churn
-ACC-1128,Rivo Systems Ltd,UK & Ireland,15000,100,Expansion,Expansion offer,Agent,,"Hi team at Rivo Systems Ltd,
+ACC-1127,Sole Health S.p.A.,Southern Europe,37500,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 47 days; high value (EUR 37,500) and not healthy",Tomás Ribeiro,,silent_churn
+ACC-1128,Rivo Systems Ltd,UK & Ireland,15000,100,Expansion,Expansion offer,Agent,,,"Hi team at Rivo Systems Ltd,
 
 Your team is getting great results with Data Governance: usage is up 48.3% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1129,Verde Media S.p.A.,Nordics,3750,100,Expansion,Expansion offer,Agent,,"Hi team at Verde Media S.p.A.,
+ACC-1129,Verde Media S.p.A.,Nordics,3750,100,Expansion,Expansion offer,Agent,,,"Hi team at Verde Media S.p.A.,
 
 Your team is getting great results with Endpoint Protection: usage is up 52.2% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1130,Alto Pharma BV,DACH,150000,90,Healthy,Adoption tips,Agent,,"Hi team at Alto Pharma BV,
+ACC-1130,Alto Pharma BV,DACH,150000,90,Healthy,Adoption tips,Agent,,,"Hi team at Alto Pharma BV,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1131,Verde Travel AB,Southern Europe,22500,60,Watch,Re-engagement,Human CSM,main champion has left,,champion_left
-ACC-1132,Pixel Travel Ltd,UK & Ireland,6000,55,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,,support_pain
-ACC-1133,Alto Systems AB,Middle East,60000,80,Healthy,Renewal prep,Agent,,"Hi team at Alto Systems AB,
+ACC-1131,Verde Travel AB,Southern Europe,22500,60,Watch,Re-engagement,Human CSM,main champion has left,Giulia Ferri,,champion_left
+ACC-1132,Pixel Travel Ltd,UK & Ireland,6000,55,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,Aoife Byrne,,support_pain
+ACC-1133,Alto Systems AB,Middle East,60000,80,Healthy,Renewal prep,Agent,,,"Hi team at Alto Systems AB,
 
 Your renewal is coming up on 2027-01-27. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1134,Pixel Retail BV,DACH,60000,100,Healthy,Adoption tips,Agent,,"Hi team at Pixel Retail BV,
+ACC-1134,Pixel Retail BV,DACH,60000,100,Healthy,Adoption tips,Agent,,,"Hi team at Pixel Retail BV,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1135,Sole Insurance S.L.,Southern Europe,8000,90,Healthy,Renewal prep,Agent,,"Hi team at Sole Insurance S.L.,
+ACC-1135,Sole Insurance S.L.,Southern Europe,8000,90,Healthy,Renewal prep,Agent,,,"Hi team at Sole Insurance S.L.,
 
 Your renewal is coming up on 2027-02-15. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1136,Faro Travel S.p.A.,UK & Ireland,22500,100,Expansion,Expansion offer,Agent,,"Hi team at Faro Travel S.p.A.,
+ACC-1136,Faro Travel S.p.A.,UK & Ireland,22500,100,Expansion,Expansion offer,Agent,,,"Hi team at Faro Travel S.p.A.,
 
 Your team is getting great results with Identity Security: usage is up 36.6% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1137,Lumen Foods Ltd,Nordics,6000,50,Watch,Re-engagement,Agent,,"Hi team at Lumen Foods Ltd,
+ACC-1137,Lumen Foods Ltd,Nordics,6000,50,Watch,Re-engagement,Agent,,,"Hi team at Lumen Foods Ltd,
 
 We noticed usage of Endpoint Protection has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1138,Pixel Systems S.L.,Middle East,120000,45,Watch,Support recovery,Human CSM,"high value (EUR 120,000) and not healthy; open P1 tickets and negative sentiment",,support_pain
-ACC-1139,Delta Labs BV,Middle East,15000,45,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,,support_pain
-ACC-1140,Atlas Media Ltd,Nordics,6000,45,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,,support_pain
-ACC-1141,Verde Foods S.p.A.,Middle East,30000,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 66 days; high value (EUR 30,000) and not healthy",,silent_churn
-ACC-1142,Alto Retail BV,Nordics,22500,100,Healthy,Adoption tips,Agent,,"Hi team at Alto Retail BV,
+ACC-1138,Pixel Systems S.L.,Middle East,120000,45,Watch,Support recovery,Human CSM,"high value (EUR 120,000) and not healthy; open P1 tickets and negative sentiment",Omar Haddad,,support_pain
+ACC-1139,Delta Labs BV,Middle East,15000,45,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,Omar Haddad,,support_pain
+ACC-1140,Atlas Media Ltd,Nordics,6000,45,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,Freja Lindqvist,,support_pain
+ACC-1141,Verde Foods S.p.A.,Middle East,30000,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 66 days; high value (EUR 30,000) and not healthy",Omar Haddad,,silent_churn
+ACC-1142,Alto Retail BV,Nordics,22500,100,Healthy,Adoption tips,Agent,,,"Hi team at Alto Retail BV,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1143,Nord Pharma Ltd,DACH,15000,100,Healthy,Adoption tips,Agent,,"Hi team at Nord Pharma Ltd,
+ACC-1143,Nord Pharma Ltd,DACH,15000,100,Healthy,Adoption tips,Agent,,,"Hi team at Nord Pharma Ltd,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1144,Pixel Logistics SAS,UK & Ireland,20000,90,Healthy,Adoption tips,Agent,,"Hi team at Pixel Logistics SAS,
+ACC-1144,Pixel Logistics SAS,UK & Ireland,20000,90,Healthy,Adoption tips,Agent,,,"Hi team at Pixel Logistics SAS,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1145,Rivo Retail S.L.,Nordics,9000,90,Healthy,Adoption tips,Agent,,"Hi team at Rivo Retail S.L.,
+ACC-1145,Rivo Retail S.L.,Nordics,9000,90,Healthy,Adoption tips,Agent,,,"Hi team at Rivo Retail S.L.,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1146,Nord Retail S.p.A.,Middle East,15000,100,Expansion,Expansion offer,Agent,,"Hi team at Nord Retail S.p.A.,
+ACC-1146,Nord Retail S.p.A.,Middle East,15000,100,Expansion,Expansion offer,Agent,,,"Hi team at Nord Retail S.p.A.,
 
 Your team is getting great results with Identity Security: usage is up 31.9% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1147,Cobalt Foods S.p.A.,DACH,7500,75,Healthy,Deployment push,Agent,,"Hi team at Cobalt Foods S.p.A.,
+ACC-1147,Cobalt Foods S.p.A.,DACH,7500,75,Healthy,Deployment push,Agent,,,"Hi team at Cobalt Foods S.p.A.,
 
 You have 16 of 50 Data Governance licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1148,Nova Insurance BV,Middle East,120000,60,Watch,Re-engagement,Human CSM,"high value (EUR 120,000) and not healthy",,silent_churn
-ACC-1149,Sole Media BV,DACH,30000,90,Healthy,Adoption tips,Agent,,"Hi team at Sole Media BV,
+ACC-1148,Nova Insurance BV,Middle East,120000,60,Watch,Re-engagement,Human CSM,"high value (EUR 120,000) and not healthy",Omar Haddad,,silent_churn
+ACC-1149,Sole Media BV,DACH,30000,90,Healthy,Adoption tips,Agent,,,"Hi team at Sole Media BV,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1150,Alto Labs BV,Middle East,9000,100,Healthy,Adoption tips,Agent,,"Hi team at Alto Labs BV,
+ACC-1150,Alto Labs BV,Middle East,9000,100,Healthy,Adoption tips,Agent,,,"Hi team at Alto Labs BV,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1151,Echo Travel SAS,UK & Ireland,150000,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 56 days; high value (EUR 150,000) and not healthy",,silent_churn
-ACC-1152,Terra Pharma GmbH,Nordics,8000,100,Healthy,Adoption tips,Agent,,"Hi team at Terra Pharma GmbH,
+ACC-1151,Echo Travel SAS,UK & Ireland,150000,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 56 days; high value (EUR 150,000) and not healthy",Aoife Byrne,,silent_churn
+ACC-1152,Terra Pharma GmbH,Nordics,8000,100,Healthy,Adoption tips,Agent,,,"Hi team at Terra Pharma GmbH,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1153,Alto Insurance AB,Southern Europe,30000,75,Healthy,Deployment push,Agent,,"Hi team at Alto Insurance AB,
+ACC-1153,Alto Insurance AB,Southern Europe,30000,75,Healthy,Deployment push,Agent,,,"Hi team at Alto Insurance AB,
 
 You have 65 of 250 Data Governance licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1154,Orbit Labs GmbH,UK & Ireland,12000,100,Expansion,Expansion offer,Agent,,"Hi team at Orbit Labs GmbH,
+ACC-1154,Orbit Labs GmbH,UK & Ireland,12000,100,Expansion,Expansion offer,Agent,,,"Hi team at Orbit Labs GmbH,
 
 Your team is getting great results with Data Governance: usage is up 21.8% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1155,Orbit Logistics GmbH,UK & Ireland,60000,80,Healthy,Renewal prep,Agent,,"Hi team at Orbit Logistics GmbH,
+ACC-1155,Orbit Logistics GmbH,UK & Ireland,60000,80,Healthy,Renewal prep,Agent,,,"Hi team at Orbit Logistics GmbH,
 
 Your renewal is coming up on 2027-02-11. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1156,Verde Engineering GmbH,Nordics,30000,90,Healthy,Adoption tips,Agent,,"Hi team at Verde Engineering GmbH,
+ACC-1156,Verde Engineering GmbH,Nordics,30000,90,Healthy,Adoption tips,Agent,,,"Hi team at Verde Engineering GmbH,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1157,Lumen Retail AB,Southern Europe,9000,65,Watch,Deployment push,Agent,,"Hi team at Lumen Retail AB,
+ACC-1157,Lumen Retail AB,Southern Europe,9000,65,Watch,Deployment push,Agent,,,"Hi team at Lumen Retail AB,
 
 You have 54 of 150 Identity Security licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1158,Verde Mobility SAS,Nordics,40000,100,Healthy,Adoption tips,Agent,,"Hi team at Verde Mobility SAS,
+ACC-1158,Verde Mobility SAS,Nordics,40000,100,Healthy,Adoption tips,Agent,,,"Hi team at Verde Mobility SAS,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1159,Vela Pharma Ltd,DACH,6000,100,Expansion,Expansion offer,Agent,,"Hi team at Vela Pharma Ltd,
+ACC-1159,Vela Pharma Ltd,DACH,6000,100,Expansion,Expansion offer,Agent,,,"Hi team at Vela Pharma Ltd,
 
 Your team is getting great results with Identity Security: usage is up 32.1% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1160,Atlas Systems AB,Nordics,2000,70,Healthy,Renewal prep,Agent,,"Hi team at Atlas Systems AB,
+ACC-1160,Atlas Systems AB,Nordics,2000,70,Healthy,Renewal prep,Agent,,,"Hi team at Atlas Systems AB,
 
 Your renewal is coming up on 2027-03-08. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1161,Faro Mobility S.p.A.,Southern Europe,15000,75,Healthy,Deployment push,Agent,,"Hi team at Faro Mobility S.p.A.,
+ACC-1161,Faro Mobility S.p.A.,Southern Europe,15000,75,Healthy,Deployment push,Agent,,,"Hi team at Faro Mobility S.p.A.,
 
 You have 62 of 250 Endpoint Protection licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1162,Atlas Retail GmbH,Southern Europe,4000,90,Healthy,Adoption tips,Agent,,"Hi team at Atlas Retail GmbH,
+ACC-1162,Atlas Retail GmbH,Southern Europe,4000,90,Healthy,Adoption tips,Agent,,,"Hi team at Atlas Retail GmbH,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1163,Terra Telecom Ltd,DACH,40000,50,Watch,Re-engagement,Human CSM,"high value (EUR 40,000) and not healthy",,silent_churn
-ACC-1164,Orbit Systems S.p.A.,DACH,6000,80,Healthy,Adoption tips,Agent,,"Hi team at Orbit Systems S.p.A.,
+ACC-1163,Terra Telecom Ltd,DACH,40000,50,Watch,Re-engagement,Human CSM,"high value (EUR 40,000) and not healthy",Lukas Weber,,silent_churn
+ACC-1164,Orbit Systems S.p.A.,DACH,6000,80,Healthy,Adoption tips,Agent,,,"Hi team at Orbit Systems S.p.A.,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1165,Blue Media BV,Middle East,30000,80,Healthy,Adoption tips,Agent,,"Hi team at Blue Media BV,
+ACC-1165,Blue Media BV,Middle East,30000,80,Healthy,Adoption tips,Agent,,,"Hi team at Blue Media BV,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1166,Blue Finance Ltd,UK & Ireland,7500,55,Watch,Deployment push,Agent,,"Hi team at Blue Finance Ltd,
+ACC-1166,Blue Finance Ltd,UK & Ireland,7500,55,Watch,Deployment push,Agent,,,"Hi team at Blue Finance Ltd,
 
 You have 5 of 50 Endpoint Protection licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1167,Delta Telecom AB,DACH,3750,90,Healthy,Adoption tips,Agent,,"Hi team at Delta Telecom AB,
+ACC-1167,Delta Telecom AB,DACH,3750,90,Healthy,Adoption tips,Agent,,,"Hi team at Delta Telecom AB,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1168,Vela Retail S.p.A.,UK & Ireland,9000,70,Healthy,Adoption tips,Agent,,"Hi team at Vela Retail S.p.A.,
+ACC-1168,Vela Retail S.p.A.,UK & Ireland,9000,70,Healthy,Adoption tips,Agent,,,"Hi team at Vela Retail S.p.A.,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1169,Pixel Retail AB,Nordics,2000,55,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,,support_pain
-ACC-1170,Gamma Retail S.p.A.,UK & Ireland,12000,100,Healthy,Adoption tips,Agent,,"Hi team at Gamma Retail S.p.A.,
+ACC-1169,Pixel Retail AB,Nordics,2000,55,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,Freja Lindqvist,,support_pain
+ACC-1170,Gamma Retail S.p.A.,UK & Ireland,12000,100,Healthy,Adoption tips,Agent,,,"Hi team at Gamma Retail S.p.A.,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1171,Vela Engineering SAS,Nordics,9000,100,Healthy,Renewal prep,Agent,,"Hi team at Vela Engineering SAS,
+ACC-1171,Vela Engineering SAS,Nordics,9000,100,Healthy,Renewal prep,Agent,,,"Hi team at Vela Engineering SAS,
 
 Your renewal is coming up on 2027-03-02. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1172,Faro Energy Ltd,UK & Ireland,3000,100,Expansion,Expansion offer,Agent,,"Hi team at Faro Energy Ltd,
+ACC-1172,Faro Energy Ltd,UK & Ireland,3000,100,Expansion,Expansion offer,Agent,,,"Hi team at Faro Energy Ltd,
 
 Your team is getting great results with Identity Security: usage is up 58.1% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1173,Rivo Insurance S.p.A.,Southern Europe,2000,80,Healthy,Renewal prep,Agent,,"Hi team at Rivo Insurance S.p.A.,
+ACC-1173,Rivo Insurance S.p.A.,Southern Europe,2000,80,Healthy,Renewal prep,Agent,,,"Hi team at Rivo Insurance S.p.A.,
 
 Your renewal is coming up on 2027-02-07. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1174,Orbit Foods S.L.,Southern Europe,9000,90,Healthy,Adoption tips,Agent,,"Hi team at Orbit Foods S.L.,
+ACC-1174,Orbit Foods S.L.,Southern Europe,9000,90,Healthy,Adoption tips,Agent,,,"Hi team at Orbit Foods S.L.,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1175,Echo Energy SAS,Southern Europe,20000,100,Healthy,Adoption tips,Agent,,"Hi team at Echo Energy SAS,
+ACC-1175,Echo Energy SAS,Southern Europe,20000,100,Healthy,Adoption tips,Agent,,,"Hi team at Echo Energy SAS,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1176,Terra Logistics BV,Nordics,22500,50,Watch,Re-engagement,Human CSM,main champion has left,,champion_left
-ACC-1177,Gamma Systems BV,Middle East,3000,100,Expansion,Expansion offer,Agent,,"Hi team at Gamma Systems BV,
+ACC-1176,Terra Logistics BV,Nordics,22500,50,Watch,Re-engagement,Human CSM,main champion has left,Freja Lindqvist,,champion_left
+ACC-1177,Gamma Systems BV,Middle East,3000,100,Expansion,Expansion offer,Agent,,,"Hi team at Gamma Systems BV,
 
 Your team is getting great results with Endpoint Protection: usage is up 34.2% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1178,Nova Media GmbH,Middle East,60000,65,Watch,Re-engagement,Human CSM,"high value (EUR 60,000) and not healthy",,silent_churn
-ACC-1179,Sole Telecom SAS,UK & Ireland,40000,65,Watch,Deployment push,Human CSM,"high value (EUR 40,000) and not healthy",,low_deployment
-ACC-1180,Gamma Engineering S.p.A.,DACH,8000,75,Healthy,Deployment push,Agent,,"Hi team at Gamma Engineering S.p.A.,
+ACC-1178,Nova Media GmbH,Middle East,60000,65,Watch,Re-engagement,Human CSM,"high value (EUR 60,000) and not healthy",Omar Haddad,,silent_churn
+ACC-1179,Sole Telecom SAS,UK & Ireland,40000,65,Watch,Deployment push,Human CSM,"high value (EUR 40,000) and not healthy",Aoife Byrne,,low_deployment
+ACC-1180,Gamma Engineering S.p.A.,DACH,8000,75,Healthy,Deployment push,Agent,,,"Hi team at Gamma Engineering S.p.A.,
 
 You have 42 of 100 Endpoint Protection licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1181,Alto Energy S.L.,UK & Ireland,30000,55,Watch,Support recovery,Human CSM,"high value (EUR 30,000) and not healthy; open P1 tickets and negative sentiment",,support_pain
-ACC-1182,Orbit Travel GmbH,Southern Europe,60000,65,Watch,Deployment push,Human CSM,"high value (EUR 60,000) and not healthy",,low_deployment
-ACC-1183,Verde Retail S.L.,DACH,9000,100,Healthy,Renewal prep,Agent,,"Hi team at Verde Retail S.L.,
+ACC-1181,Alto Energy S.L.,UK & Ireland,30000,55,Watch,Support recovery,Human CSM,"high value (EUR 30,000) and not healthy; open P1 tickets and negative sentiment",Aoife Byrne,,support_pain
+ACC-1182,Orbit Travel GmbH,Southern Europe,60000,65,Watch,Deployment push,Human CSM,"high value (EUR 60,000) and not healthy",Tomás Ribeiro,,low_deployment
+ACC-1183,Verde Retail S.L.,DACH,9000,100,Healthy,Renewal prep,Agent,,,"Hi team at Verde Retail S.L.,
 
 Your renewal is coming up on 2027-01-17. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1184,Atlas Telecom AB,UK & Ireland,15000,55,Watch,Adoption tips,Human CSM,main champion has left,,champion_left
-ACC-1185,Helio Labs S.p.A.,DACH,3000,90,Healthy,Renewal prep,Agent,,"Hi team at Helio Labs S.p.A.,
+ACC-1184,Atlas Telecom AB,UK & Ireland,15000,55,Watch,Adoption tips,Human CSM,main champion has left,Aoife Byrne,,champion_left
+ACC-1185,Helio Labs S.p.A.,DACH,3000,90,Healthy,Renewal prep,Agent,,,"Hi team at Helio Labs S.p.A.,
 
 Your renewal is coming up on 2027-01-01. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1186,Orbit Systems GmbH,UK & Ireland,3750,100,Healthy,Adoption tips,Agent,,"Hi team at Orbit Systems GmbH,
+ACC-1186,Orbit Systems GmbH,UK & Ireland,3750,100,Healthy,Adoption tips,Agent,,,"Hi team at Orbit Systems GmbH,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1187,Faro Finance BV,Southern Europe,22500,80,Healthy,Adoption tips,Agent,,"Hi team at Faro Finance BV,
+ACC-1187,Faro Finance BV,Southern Europe,22500,80,Healthy,Adoption tips,Agent,,,"Hi team at Faro Finance BV,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1188,Rivo Health S.p.A.,Nordics,37500,60,Watch,Re-engagement,Human CSM,"high value (EUR 37,500) and not healthy",,silent_churn
-ACC-1189,Terra Media GmbH,UK & Ireland,9000,100,Expansion,Expansion offer,Agent,,"Hi team at Terra Media GmbH,
+ACC-1188,Rivo Health S.p.A.,Nordics,37500,60,Watch,Re-engagement,Human CSM,"high value (EUR 37,500) and not healthy",Freja Lindqvist,,silent_churn
+ACC-1189,Terra Media GmbH,UK & Ireland,9000,100,Expansion,Expansion offer,Agent,,,"Hi team at Terra Media GmbH,
 
 Your team is getting great results with Backup & Recovery: usage is up 22.7% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1190,Cobalt Mobility AB,Middle East,37500,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 83 days; high value (EUR 37,500) and not healthy",,silent_churn
-ACC-1191,Cobalt Engineering SAS,DACH,7500,100,Expansion,Expansion offer,Agent,,"Hi team at Cobalt Engineering SAS,
+ACC-1190,Cobalt Mobility AB,Middle East,37500,40,At risk,Re-engagement,Human CSM,"at risk with renewal in 83 days; high value (EUR 37,500) and not healthy",Omar Haddad,,silent_churn
+ACC-1191,Cobalt Engineering SAS,DACH,7500,100,Expansion,Expansion offer,Agent,,,"Hi team at Cobalt Engineering SAS,
 
 Your team is getting great results with Identity Security: usage is up 52.7% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1192,Atlas Telecom GmbH,UK & Ireland,75000,100,Healthy,Adoption tips,Agent,,"Hi team at Atlas Telecom GmbH,
+ACC-1192,Atlas Telecom GmbH,UK & Ireland,75000,100,Healthy,Adoption tips,Agent,,,"Hi team at Atlas Telecom GmbH,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1193,Delta Engineering Ltd,Southern Europe,80000,90,Healthy,Adoption tips,Agent,,"Hi team at Delta Engineering Ltd,
+ACC-1193,Delta Engineering Ltd,Southern Europe,80000,90,Healthy,Adoption tips,Agent,,,"Hi team at Delta Engineering Ltd,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1194,Sole Systems S.p.A.,Southern Europe,40000,90,Healthy,Adoption tips,Agent,,"Hi team at Sole Systems S.p.A.,
+ACC-1194,Sole Systems S.p.A.,Southern Europe,40000,90,Healthy,Adoption tips,Agent,,,"Hi team at Sole Systems S.p.A.,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1195,Nova Labs S.p.A.,Southern Europe,3750,75,Healthy,Deployment push,Agent,,"Hi team at Nova Labs S.p.A.,
+ACC-1195,Nova Labs S.p.A.,Southern Europe,3750,75,Healthy,Deployment push,Agent,,,"Hi team at Nova Labs S.p.A.,
 
 You have 4 of 25 Backup & Recovery licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1196,Sole Media SAS,UK & Ireland,30000,60,Watch,Re-engagement,Human CSM,"high value (EUR 30,000) and not healthy",,silent_churn
-ACC-1197,Kappa Travel Ltd,DACH,3750,75,Healthy,Deployment push,Agent,,"Hi team at Kappa Travel Ltd,
+ACC-1196,Sole Media SAS,UK & Ireland,30000,60,Watch,Re-engagement,Human CSM,"high value (EUR 30,000) and not healthy",Aoife Byrne,,silent_churn
+ACC-1197,Kappa Travel Ltd,DACH,3750,75,Healthy,Deployment push,Agent,,,"Hi team at Kappa Travel Ltd,
 
 You have 10 of 25 Data Governance licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1198,Nord Telecom SAS,DACH,3000,85,Healthy,Renewal prep,Human CSM,main champion has left,,champion_left
-ACC-1199,Kappa Systems S.p.A.,DACH,8000,75,Healthy,Deployment push,Agent,,"Hi team at Kappa Systems S.p.A.,
+ACC-1198,Nord Telecom SAS,DACH,3000,85,Healthy,Renewal prep,Human CSM,main champion has left,Lukas Weber,,champion_left
+ACC-1199,Kappa Systems S.p.A.,DACH,8000,75,Healthy,Deployment push,Agent,,,"Hi team at Kappa Systems S.p.A.,
 
 You have 29 of 100 Endpoint Protection licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1200,Delta Media Ltd,Nordics,12000,75,Healthy,Adoption tips,Human CSM,main champion has left,,champion_left
-ACC-1201,Orbit Insurance Ltd,Middle East,9000,100,Healthy,Adoption tips,Agent,,"Hi team at Orbit Insurance Ltd,
+ACC-1200,Delta Media Ltd,Nordics,12000,75,Healthy,Adoption tips,Human CSM,main champion has left,Freja Lindqvist,,champion_left
+ACC-1201,Orbit Insurance Ltd,Middle East,9000,100,Healthy,Adoption tips,Agent,,,"Hi team at Orbit Insurance Ltd,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1202,Atlas Finance GmbH,DACH,1500,65,Watch,Deployment push,Agent,,"Hi team at Atlas Finance GmbH,
+ACC-1202,Atlas Finance GmbH,DACH,1500,65,Watch,Deployment push,Agent,,,"Hi team at Atlas Finance GmbH,
 
 You have 9 of 25 Data Governance licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1203,Sole Foods S.p.A.,Southern Europe,20000,60,Watch,Re-engagement,Human CSM,main champion has left,,champion_left
-ACC-1204,Delta Health BV,UK & Ireland,60000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,,expansion
-ACC-1205,Verde Pharma BV,UK & Ireland,3000,65,Watch,Deployment push,Agent,,"Hi team at Verde Pharma BV,
+ACC-1203,Sole Foods S.p.A.,Southern Europe,20000,60,Watch,Re-engagement,Human CSM,main champion has left,Giulia Ferri,,champion_left
+ACC-1204,Delta Health BV,UK & Ireland,60000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,Aoife Byrne,,expansion
+ACC-1205,Verde Pharma BV,UK & Ireland,3000,65,Watch,Deployment push,Agent,,,"Hi team at Verde Pharma BV,
 
 You have 15 of 50 Backup & Recovery licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1206,Echo Foods AB,Nordics,9000,100,Healthy,Renewal prep,Agent,,"Hi team at Echo Foods AB,
+ACC-1206,Echo Foods AB,Nordics,9000,100,Healthy,Renewal prep,Agent,,,"Hi team at Echo Foods AB,
 
 Your renewal is coming up on 2027-01-04. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1207,Blue Media GmbH,Nordics,15000,100,Expansion,Expansion offer,Agent,,"Hi team at Blue Media GmbH,
+ACC-1207,Blue Media GmbH,Nordics,15000,100,Expansion,Expansion offer,Agent,,,"Hi team at Blue Media GmbH,
 
 Your team is getting great results with Data Governance: usage is up 34.3% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1208,Kappa Labs S.L.,DACH,1500,75,Healthy,Deployment push,Agent,,"Hi team at Kappa Labs S.L.,
+ACC-1208,Kappa Labs S.L.,DACH,1500,75,Healthy,Deployment push,Agent,,,"Hi team at Kappa Labs S.L.,
 
 You have 3 of 25 Backup & Recovery licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1209,Orbit Systems S.L.,Southern Europe,60000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,,expansion
-ACC-1210,Blue Engineering S.p.A.,Southern Europe,120000,75,Healthy,Deployment push,Agent,,"Hi team at Blue Engineering S.p.A.,
+ACC-1209,Orbit Systems S.L.,Southern Europe,60000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,Giulia Ferri,,expansion
+ACC-1210,Blue Engineering S.p.A.,Southern Europe,120000,75,Healthy,Deployment push,Agent,,,"Hi team at Blue Engineering S.p.A.,
 
 You have 327 of 1000 Data Governance licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1211,Nord Logistics SAS,Middle East,12000,60,Watch,Re-engagement,Agent,,"Hi team at Nord Logistics SAS,
+ACC-1211,Nord Logistics SAS,Middle East,12000,60,Watch,Re-engagement,Agent,,,"Hi team at Nord Logistics SAS,
 
 We noticed usage of Identity Security has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1212,Helio Logistics Ltd,DACH,15000,90,Healthy,Adoption tips,Agent,,"Hi team at Helio Logistics Ltd,
+ACC-1212,Helio Logistics Ltd,DACH,15000,90,Healthy,Adoption tips,Agent,,,"Hi team at Helio Logistics Ltd,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1213,Cobalt Labs S.L.,Middle East,150000,60,Watch,Re-engagement,Human CSM,"high value (EUR 150,000) and not healthy",,silent_churn
-ACC-1214,Delta Pharma SAS,Southern Europe,22500,80,Healthy,Adoption tips,Agent,,"Hi team at Delta Pharma SAS,
+ACC-1213,Cobalt Labs S.L.,Middle East,150000,60,Watch,Re-engagement,Human CSM,"high value (EUR 150,000) and not healthy",Omar Haddad,,silent_churn
+ACC-1214,Delta Pharma SAS,Southern Europe,22500,80,Healthy,Adoption tips,Agent,,,"Hi team at Delta Pharma SAS,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1215,Verde Insurance SAS,DACH,80000,100,Healthy,Adoption tips,Agent,,"Hi team at Verde Insurance SAS,
+ACC-1215,Verde Insurance SAS,DACH,80000,100,Healthy,Adoption tips,Agent,,,"Hi team at Verde Insurance SAS,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1216,Delta Retail BV,DACH,120000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,,expansion
-ACC-1217,Echo Telecom Ltd,UK & Ireland,3750,65,Watch,Deployment push,Agent,,"Hi team at Echo Telecom Ltd,
+ACC-1216,Delta Retail BV,DACH,120000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,Lukas Weber,,expansion
+ACC-1217,Echo Telecom Ltd,UK & Ireland,3750,65,Watch,Deployment push,Agent,,,"Hi team at Echo Telecom Ltd,
 
 You have 10 of 25 Data Governance licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1218,Atlas Mobility SAS,Middle East,20000,60,Watch,Re-engagement,Human CSM,main champion has left,,champion_left
-ACC-1219,Helio Telecom S.L.,Nordics,15000,100,Expansion,Expansion offer,Agent,,"Hi team at Helio Telecom S.L.,
+ACC-1218,Atlas Mobility SAS,Middle East,20000,60,Watch,Re-engagement,Human CSM,main champion has left,Omar Haddad,,champion_left
+ACC-1219,Helio Telecom S.L.,Nordics,15000,100,Expansion,Expansion offer,Agent,,,"Hi team at Helio Telecom S.L.,
 
 Your team is getting great results with Identity Security: usage is up 57.4% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1220,Atlas Insurance Ltd,UK & Ireland,30000,65,Watch,Deployment push,Human CSM,"high value (EUR 30,000) and not healthy",,low_deployment
-ACC-1221,Rivo Retail AB,Nordics,1500,75,Healthy,Deployment push,Agent,,"Hi team at Rivo Retail AB,
+ACC-1220,Atlas Insurance Ltd,UK & Ireland,30000,65,Watch,Deployment push,Human CSM,"high value (EUR 30,000) and not healthy",Aoife Byrne,,low_deployment
+ACC-1221,Rivo Retail AB,Nordics,1500,75,Healthy,Deployment push,Agent,,,"Hi team at Rivo Retail AB,
 
 You have 5 of 25 Identity Security licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1222,Nova Telecom S.L.,Middle East,6000,100,Healthy,Adoption tips,Agent,,"Hi team at Nova Telecom S.L.,
+ACC-1222,Nova Telecom S.L.,Middle East,6000,100,Healthy,Adoption tips,Agent,,,"Hi team at Nova Telecom S.L.,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1223,Echo Retail GmbH,UK & Ireland,80000,100,Healthy,Renewal prep,Agent,,"Hi team at Echo Retail GmbH,
+ACC-1223,Echo Retail GmbH,UK & Ireland,80000,100,Healthy,Renewal prep,Agent,,,"Hi team at Echo Retail GmbH,
 
 Your renewal is coming up on 2027-02-07. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1224,Blue Insurance SAS,Middle East,4000,100,Healthy,Renewal prep,Agent,,"Hi team at Blue Insurance SAS,
+ACC-1224,Blue Insurance SAS,Middle East,4000,100,Healthy,Renewal prep,Agent,,,"Hi team at Blue Insurance SAS,
 
 Your renewal is coming up on 2027-01-20. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1225,Vela Energy BV,Nordics,3000,50,Watch,Re-engagement,Agent,,"Hi team at Vela Energy BV,
+ACC-1225,Vela Energy BV,Nordics,3000,50,Watch,Re-engagement,Agent,,,"Hi team at Vela Energy BV,
 
 We noticed usage of Data Governance has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1226,Pixel Foods AB,Middle East,1500,65,Watch,Deployment push,Agent,,"Hi team at Pixel Foods AB,
+ACC-1226,Pixel Foods AB,Middle East,1500,65,Watch,Deployment push,Agent,,,"Hi team at Pixel Foods AB,
 
 You have 5 of 25 Backup & Recovery licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1227,Faro Media Ltd,Middle East,37500,90,Healthy,Renewal prep,Agent,,"Hi team at Faro Media Ltd,
+ACC-1227,Faro Media Ltd,Middle East,37500,90,Healthy,Renewal prep,Agent,,,"Hi team at Faro Media Ltd,
 
 Your renewal is coming up on 2027-02-18. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1228,Blue Retail Ltd,UK & Ireland,60000,90,Healthy,Renewal prep,Agent,,"Hi team at Blue Retail Ltd,
+ACC-1228,Blue Retail Ltd,UK & Ireland,60000,90,Healthy,Renewal prep,Agent,,,"Hi team at Blue Retail Ltd,
 
 Your renewal is coming up on 2027-03-19. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1229,Gamma Logistics SAS,Middle East,20000,75,Healthy,Deployment push,Agent,,"Hi team at Gamma Logistics SAS,
+ACC-1229,Gamma Logistics SAS,Middle East,20000,75,Healthy,Deployment push,Agent,,,"Hi team at Gamma Logistics SAS,
 
 You have 71 of 250 Endpoint Protection licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1230,Sole Logistics AB,Middle East,12000,60,Watch,Re-engagement,Agent,,"Hi team at Sole Logistics AB,
+ACC-1230,Sole Logistics AB,Middle East,12000,60,Watch,Re-engagement,Agent,,,"Hi team at Sole Logistics AB,
 
 We noticed usage of Identity Security has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1231,Echo Health S.p.A.,Southern Europe,3750,100,Healthy,Adoption tips,Agent,,"Hi team at Echo Health S.p.A.,
+ACC-1231,Echo Health S.p.A.,Southern Europe,3750,100,Healthy,Adoption tips,Agent,,,"Hi team at Echo Health S.p.A.,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1232,Nord Systems S.p.A.,UK & Ireland,3000,65,Watch,Deployment push,Agent,,"Hi team at Nord Systems S.p.A.,
+ACC-1232,Nord Systems S.p.A.,UK & Ireland,3000,65,Watch,Deployment push,Agent,,,"Hi team at Nord Systems S.p.A.,
 
 You have 9 of 50 Identity Security licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1233,Nord Finance S.p.A.,Southern Europe,15000,100,Healthy,Adoption tips,Agent,,"Hi team at Nord Finance S.p.A.,
+ACC-1233,Nord Finance S.p.A.,Southern Europe,15000,100,Healthy,Adoption tips,Agent,,,"Hi team at Nord Finance S.p.A.,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1234,Lumen Travel AB,UK & Ireland,12000,40,At risk,Re-engagement,Human CSM,at risk with renewal in 92 days,,silent_churn
-ACC-1235,Faro Labs SAS,Southern Europe,60000,100,Healthy,Adoption tips,Agent,,"Hi team at Faro Labs SAS,
+ACC-1234,Lumen Travel AB,UK & Ireland,12000,40,At risk,Re-engagement,Human CSM,at risk with renewal in 92 days,Aoife Byrne,,silent_churn
+ACC-1235,Faro Labs SAS,Southern Europe,60000,100,Healthy,Adoption tips,Agent,,,"Hi team at Faro Labs SAS,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1236,Helio Pharma S.p.A.,Nordics,120000,90,Healthy,Adoption tips,Agent,,"Hi team at Helio Pharma S.p.A.,
+ACC-1236,Helio Pharma S.p.A.,Nordics,120000,90,Healthy,Adoption tips,Agent,,,"Hi team at Helio Pharma S.p.A.,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1237,Blue Pharma S.p.A.,Nordics,4000,90,Healthy,Adoption tips,Agent,,"Hi team at Blue Pharma S.p.A.,
+ACC-1237,Blue Pharma S.p.A.,Nordics,4000,90,Healthy,Adoption tips,Agent,,,"Hi team at Blue Pharma S.p.A.,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1238,Pixel Systems AB,Nordics,9000,65,Watch,Adoption tips,Human CSM,main champion has left,,champion_left
-ACC-1239,Terra Energy S.p.A.,Middle East,12000,100,Healthy,Adoption tips,Agent,,"Hi team at Terra Energy S.p.A.,
+ACC-1238,Pixel Systems AB,Nordics,9000,65,Watch,Adoption tips,Human CSM,main champion has left,Freja Lindqvist,,champion_left
+ACC-1239,Terra Energy S.p.A.,Middle East,12000,100,Healthy,Adoption tips,Agent,,,"Hi team at Terra Energy S.p.A.,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1240,Atlas Logistics S.p.A.,Middle East,60000,90,Healthy,Adoption tips,Agent,,"Hi team at Atlas Logistics S.p.A.,
+ACC-1240,Atlas Logistics S.p.A.,Middle East,60000,90,Healthy,Adoption tips,Agent,,,"Hi team at Atlas Logistics S.p.A.,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1241,Rivo Mobility GmbH,UK & Ireland,20000,75,Healthy,Adoption tips,Human CSM,main champion has left,,champion_left
-ACC-1242,Kappa Finance GmbH,UK & Ireland,20000,75,Healthy,Deployment push,Agent,,"Hi team at Kappa Finance GmbH,
+ACC-1241,Rivo Mobility GmbH,UK & Ireland,20000,75,Healthy,Adoption tips,Human CSM,main champion has left,Aoife Byrne,,champion_left
+ACC-1242,Kappa Finance GmbH,UK & Ireland,20000,75,Healthy,Deployment push,Agent,,,"Hi team at Kappa Finance GmbH,
 
 You have 54 of 250 Backup & Recovery licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1243,Atlas Media GmbH,UK & Ireland,80000,60,Watch,Re-engagement,Human CSM,"high value (EUR 80,000) and not healthy",,silent_churn
-ACC-1244,Nova Telecom SAS,Middle East,7500,50,Watch,Re-engagement,Agent,,"Hi team at Nova Telecom SAS,
+ACC-1243,Atlas Media GmbH,UK & Ireland,80000,60,Watch,Re-engagement,Human CSM,"high value (EUR 80,000) and not healthy",Aoife Byrne,,silent_churn
+ACC-1244,Nova Telecom SAS,Middle East,7500,50,Watch,Re-engagement,Agent,,,"Hi team at Nova Telecom SAS,
 
 We noticed usage of Backup & Recovery has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1245,Atlas Mobility S.L.,Middle East,12000,90,Healthy,Adoption tips,Agent,,"Hi team at Atlas Mobility S.L.,
+ACC-1245,Atlas Mobility S.L.,Middle East,12000,90,Healthy,Adoption tips,Agent,,,"Hi team at Atlas Mobility S.L.,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1246,Rivo Insurance SAS,UK & Ireland,37500,55,Watch,Deployment push,Human CSM,"high value (EUR 37,500) and not healthy",,low_deployment
-ACC-1247,Terra Energy S.L.,UK & Ireland,120000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,,expansion
-ACC-1248,Echo Foods S.p.A.,Nordics,30000,100,Healthy,Renewal prep,Agent,,"Hi team at Echo Foods S.p.A.,
+ACC-1246,Rivo Insurance SAS,UK & Ireland,37500,55,Watch,Deployment push,Human CSM,"high value (EUR 37,500) and not healthy",Aoife Byrne,,low_deployment
+ACC-1247,Terra Energy S.L.,UK & Ireland,120000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,Aoife Byrne,,expansion
+ACC-1248,Echo Foods S.p.A.,Nordics,30000,100,Healthy,Renewal prep,Agent,,,"Hi team at Echo Foods S.p.A.,
 
 Your renewal is coming up on 2027-01-05. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1249,Gamma Energy AB,Middle East,30000,70,Healthy,Adoption tips,Agent,,"Hi team at Gamma Energy AB,
+ACC-1249,Gamma Energy AB,Middle East,30000,70,Healthy,Adoption tips,Agent,,,"Hi team at Gamma Energy AB,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1250,Verde Media Ltd,Southern Europe,12000,50,Watch,Re-engagement,Human CSM,main champion has left,,champion_left
-ACC-1251,Cobalt Retail S.L.,Southern Europe,12000,55,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,,support_pain
-ACC-1252,Cobalt Systems S.L.,UK & Ireland,18000,65,Watch,Deployment push,Agent,,"Hi team at Cobalt Systems S.L.,
+ACC-1250,Verde Media Ltd,Southern Europe,12000,50,Watch,Re-engagement,Human CSM,main champion has left,Tomás Ribeiro,,champion_left
+ACC-1251,Cobalt Retail S.L.,Southern Europe,12000,55,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,Tomás Ribeiro,,support_pain
+ACC-1252,Cobalt Systems S.L.,UK & Ireland,18000,65,Watch,Deployment push,Agent,,,"Hi team at Cobalt Systems S.L.,
 
 You have 58 of 150 Endpoint Protection licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1253,Cobalt Mobility Ltd,UK & Ireland,12000,100,Expansion,Expansion offer,Agent,,"Hi team at Cobalt Mobility Ltd,
+ACC-1253,Cobalt Mobility Ltd,UK & Ireland,12000,100,Expansion,Expansion offer,Agent,,,"Hi team at Cobalt Mobility Ltd,
 
 Your team is getting great results with Backup & Recovery: usage is up 51.2% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1254,Gamma Health Ltd,Nordics,30000,90,Healthy,Adoption tips,Agent,,"Hi team at Gamma Health Ltd,
+ACC-1254,Gamma Health Ltd,Nordics,30000,90,Healthy,Adoption tips,Agent,,,"Hi team at Gamma Health Ltd,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1255,Helio Engineering S.L.,Nordics,30000,55,Watch,Re-engagement,Human CSM,"high value (EUR 30,000) and not healthy",,silent_churn
-ACC-1256,Kappa Engineering Ltd,UK & Ireland,18000,100,Expansion,Expansion offer,Agent,,"Hi team at Kappa Engineering Ltd,
+ACC-1255,Helio Engineering S.L.,Nordics,30000,55,Watch,Re-engagement,Human CSM,"high value (EUR 30,000) and not healthy",Freja Lindqvist,,silent_churn
+ACC-1256,Kappa Engineering Ltd,UK & Ireland,18000,100,Expansion,Expansion offer,Agent,,,"Hi team at Kappa Engineering Ltd,
 
 Your team is getting great results with Identity Security: usage is up 27.2% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1257,Echo Media SAS,Middle East,150000,90,Healthy,Adoption tips,Agent,,"Hi team at Echo Media SAS,
+ACC-1257,Echo Media SAS,Middle East,150000,90,Healthy,Adoption tips,Agent,,,"Hi team at Echo Media SAS,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1258,Terra Systems S.L.,DACH,15000,90,Healthy,Adoption tips,Agent,,"Hi team at Terra Systems S.L.,
+ACC-1258,Terra Systems S.L.,DACH,15000,90,Healthy,Adoption tips,Agent,,,"Hi team at Terra Systems S.L.,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1259,Rivo Travel Ltd,DACH,9000,40,At risk,Re-engagement,Human CSM,at risk with renewal in 60 days,,silent_churn
-ACC-1260,Nord Systems SAS,Nordics,80000,100,Healthy,Renewal prep,Agent,,"Hi team at Nord Systems SAS,
+ACC-1259,Rivo Travel Ltd,DACH,9000,40,At risk,Re-engagement,Human CSM,at risk with renewal in 60 days,Lukas Weber,,silent_churn
+ACC-1260,Nord Systems SAS,Nordics,80000,100,Healthy,Renewal prep,Agent,,,"Hi team at Nord Systems SAS,
 
 Your renewal is coming up on 2027-02-05. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1261,Lumen Telecom S.p.A.,Middle East,18000,100,Healthy,Adoption tips,Agent,,"Hi team at Lumen Telecom S.p.A.,
+ACC-1261,Lumen Telecom S.p.A.,Middle East,18000,100,Healthy,Adoption tips,Agent,,,"Hi team at Lumen Telecom S.p.A.,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1262,Pixel Foods S.p.A.,UK & Ireland,9000,55,Watch,Re-engagement,Agent,,"Hi team at Pixel Foods S.p.A.,
+ACC-1262,Pixel Foods S.p.A.,UK & Ireland,9000,55,Watch,Re-engagement,Agent,,,"Hi team at Pixel Foods S.p.A.,
 
 We noticed usage of Endpoint Protection has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1263,Faro Health AB,Nordics,4000,45,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,,support_pain
-ACC-1264,Nova Media BV,Middle East,60000,90,Healthy,Adoption tips,Agent,,"Hi team at Nova Media BV,
+ACC-1263,Faro Health AB,Nordics,4000,45,Watch,Support recovery,Human CSM,open P1 tickets and negative sentiment,Freja Lindqvist,,support_pain
+ACC-1264,Nova Media BV,Middle East,60000,90,Healthy,Adoption tips,Agent,,,"Hi team at Nova Media BV,
 
 Here are three quick tips to get even more from Identity Security this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1265,Delta Finance AB,DACH,9000,75,Healthy,Deployment push,Agent,,"Hi team at Delta Finance AB,
+ACC-1265,Delta Finance AB,DACH,9000,75,Healthy,Deployment push,Agent,,,"Hi team at Delta Finance AB,
 
 You have 46 of 150 Identity Security licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1266,Alto Health S.p.A.,UK & Ireland,150000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,,expansion
-ACC-1267,Nova Energy Ltd,Middle East,15000,90,Healthy,Adoption tips,Agent,,"Hi team at Nova Energy Ltd,
+ACC-1266,Alto Health S.p.A.,UK & Ireland,150000,100,Expansion,Expansion offer,Human CSM,expansion opportunity worth a conversation,Aoife Byrne,,expansion
+ACC-1267,Nova Energy Ltd,Middle East,15000,90,Healthy,Adoption tips,Agent,,,"Hi team at Nova Energy Ltd,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1268,Lumen Logistics S.L.,UK & Ireland,18000,100,Healthy,Adoption tips,Agent,,"Hi team at Lumen Logistics S.L.,
+ACC-1268,Lumen Logistics S.L.,UK & Ireland,18000,100,Healthy,Adoption tips,Agent,,,"Hi team at Lumen Logistics S.L.,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1269,Kappa Telecom Ltd,Middle East,4000,90,Healthy,Adoption tips,Agent,,"Hi team at Kappa Telecom Ltd,
+ACC-1269,Kappa Telecom Ltd,Middle East,4000,90,Healthy,Adoption tips,Agent,,,"Hi team at Kappa Telecom Ltd,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1270,Delta Retail S.p.A.,Middle East,7500,40,At risk,Re-engagement,Human CSM,at risk with renewal in 53 days,,silent_churn
-ACC-1271,Helio Systems BV,Southern Europe,120000,55,Watch,Deployment push,Human CSM,"high value (EUR 120,000) and not healthy",,low_deployment
-ACC-1272,Cobalt Telecom GmbH,DACH,3000,90,Healthy,Adoption tips,Agent,,"Hi team at Cobalt Telecom GmbH,
+ACC-1270,Delta Retail S.p.A.,Middle East,7500,40,At risk,Re-engagement,Human CSM,at risk with renewal in 53 days,Omar Haddad,,silent_churn
+ACC-1271,Helio Systems BV,Southern Europe,120000,55,Watch,Deployment push,Human CSM,"high value (EUR 120,000) and not healthy",Giulia Ferri,,low_deployment
+ACC-1272,Cobalt Telecom GmbH,DACH,3000,90,Healthy,Adoption tips,Agent,,,"Hi team at Cobalt Telecom GmbH,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1273,Vela Engineering S.L.,UK & Ireland,30000,80,Healthy,Adoption tips,Agent,,"Hi team at Vela Engineering S.L.,
+ACC-1273,Vela Engineering S.L.,UK & Ireland,30000,80,Healthy,Adoption tips,Agent,,,"Hi team at Vela Engineering S.L.,
 
 Here are three quick tips to get even more from Data Governance this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1274,Echo Pharma GmbH,Southern Europe,37500,75,Healthy,Deployment push,Agent,,"Hi team at Echo Pharma GmbH,
+ACC-1274,Echo Pharma GmbH,Southern Europe,37500,75,Healthy,Deployment push,Agent,,,"Hi team at Echo Pharma GmbH,
 
 You have 82 of 250 Identity Security licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1275,Pixel Pharma GmbH,Middle East,15000,100,Expansion,Expansion offer,Agent,,"Hi team at Pixel Pharma GmbH,
+ACC-1275,Pixel Pharma GmbH,Middle East,15000,100,Expansion,Expansion offer,Agent,,,"Hi team at Pixel Pharma GmbH,
 
 Your team is getting great results with Endpoint Protection: usage is up 39.4% in the last 90 days. Would it be useful to talk about covering more users or adding related capabilities?",expansion
-ACC-1276,Blue Engineering AB,Southern Europe,3000,40,At risk,Re-engagement,Human CSM,at risk with renewal in 86 days,,silent_churn
-ACC-1277,Gamma Systems SAS,Southern Europe,2000,60,Watch,Re-engagement,Agent,,"Hi team at Gamma Systems SAS,
+ACC-1276,Blue Engineering AB,Southern Europe,3000,40,At risk,Re-engagement,Human CSM,at risk with renewal in 86 days,Tomás Ribeiro,,silent_churn
+ACC-1277,Gamma Systems SAS,Southern Europe,2000,60,Watch,Re-engagement,Agent,,,"Hi team at Gamma Systems SAS,
 
 We noticed usage of Data Governance has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1278,Atlas Engineering SAS,Southern Europe,80000,55,Watch,Support recovery,Human CSM,"high value (EUR 80,000) and not healthy; open P1 tickets and negative sentiment",,support_pain
-ACC-1279,Vela Mobility Ltd,Middle East,7500,90,Healthy,Adoption tips,Agent,,"Hi team at Vela Mobility Ltd,
+ACC-1278,Atlas Engineering SAS,Southern Europe,80000,55,Watch,Support recovery,Human CSM,"high value (EUR 80,000) and not healthy; open P1 tickets and negative sentiment",Giulia Ferri,,support_pain
+ACC-1279,Vela Mobility Ltd,Middle East,7500,90,Healthy,Adoption tips,Agent,,,"Hi team at Vela Mobility Ltd,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1280,Rivo Systems S.p.A.,Southern Europe,4000,75,Healthy,Adoption tips,Human CSM,main champion has left,,champion_left
-ACC-1281,Gamma Engineering Ltd,Middle East,6000,55,Watch,Deployment push,Agent,,"Hi team at Gamma Engineering Ltd,
+ACC-1280,Rivo Systems S.p.A.,Southern Europe,4000,75,Healthy,Adoption tips,Human CSM,main champion has left,Tomás Ribeiro,,champion_left
+ACC-1281,Gamma Engineering Ltd,Middle East,6000,55,Watch,Deployment push,Agent,,,"Hi team at Gamma Engineering Ltd,
 
 You have 18 of 50 Endpoint Protection licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1282,Kappa Telecom SAS,Southern Europe,150000,90,Healthy,Adoption tips,Agent,,"Hi team at Kappa Telecom SAS,
+ACC-1282,Kappa Telecom SAS,Southern Europe,150000,90,Healthy,Adoption tips,Agent,,,"Hi team at Kappa Telecom SAS,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1283,Gamma Media Ltd,Nordics,6000,75,Healthy,Deployment push,Agent,,"Hi team at Gamma Media Ltd,
+ACC-1283,Gamma Media Ltd,Nordics,6000,75,Healthy,Deployment push,Agent,,,"Hi team at Gamma Media Ltd,
 
 You have 44 of 100 Endpoint Protection licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1284,Helio Telecom AB,Nordics,6000,50,Watch,Re-engagement,Agent,,"Hi team at Helio Telecom AB,
+ACC-1284,Helio Telecom AB,Nordics,6000,50,Watch,Re-engagement,Agent,,,"Hi team at Helio Telecom AB,
 
 We noticed usage of Backup & Recovery has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1285,Rivo Mobility S.p.A.,DACH,6000,65,Watch,Deployment push,Agent,,"Hi team at Rivo Mobility S.p.A.,
+ACC-1285,Rivo Mobility S.p.A.,DACH,6000,65,Watch,Deployment push,Agent,,,"Hi team at Rivo Mobility S.p.A.,
 
 You have 36 of 100 Identity Security licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1286,Verde Foods GmbH,UK & Ireland,3000,90,Healthy,Adoption tips,Agent,,"Hi team at Verde Foods GmbH,
+ACC-1286,Verde Foods GmbH,UK & Ireland,3000,90,Healthy,Adoption tips,Agent,,,"Hi team at Verde Foods GmbH,
 
 Here are three quick tips to get even more from Endpoint Protection this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1287,Helio Foods Ltd,UK & Ireland,6000,90,Healthy,Adoption tips,Agent,,"Hi team at Helio Foods Ltd,
+ACC-1287,Helio Foods Ltd,UK & Ireland,6000,90,Healthy,Adoption tips,Agent,,,"Hi team at Helio Foods Ltd,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1288,Nord Labs BV,Southern Europe,60000,90,Healthy,Adoption tips,Agent,,"Hi team at Nord Labs BV,
+ACC-1288,Nord Labs BV,Southern Europe,60000,90,Healthy,Adoption tips,Agent,,,"Hi team at Nord Labs BV,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
-ACC-1289,Kappa Media S.L.,UK & Ireland,37500,55,Watch,Re-engagement,Human CSM,"high value (EUR 37,500) and not healthy",,silent_churn
-ACC-1290,Atlas Foods AB,Nordics,30000,45,Watch,Support recovery,Human CSM,"high value (EUR 30,000) and not healthy; open P1 tickets and negative sentiment",,support_pain
-ACC-1291,Faro Telecom Ltd,UK & Ireland,20000,55,Watch,Deployment push,Agent,,"Hi team at Faro Telecom Ltd,
+ACC-1289,Kappa Media S.L.,UK & Ireland,37500,55,Watch,Re-engagement,Human CSM,"high value (EUR 37,500) and not healthy",Aoife Byrne,,silent_churn
+ACC-1290,Atlas Foods AB,Nordics,30000,45,Watch,Support recovery,Human CSM,"high value (EUR 30,000) and not healthy; open P1 tickets and negative sentiment",Freja Lindqvist,,support_pain
+ACC-1291,Faro Telecom Ltd,UK & Ireland,20000,55,Watch,Deployment push,Agent,,,"Hi team at Faro Telecom Ltd,
 
 You have 74 of 250 Identity Security licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1292,Helio Mobility S.L.,Southern Europe,22500,90,Healthy,Renewal prep,Agent,,"Hi team at Helio Mobility S.L.,
+ACC-1292,Helio Mobility S.L.,Southern Europe,22500,90,Healthy,Renewal prep,Agent,,,"Hi team at Helio Mobility S.L.,
 
 Your renewal is coming up on 2027-02-23. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1293,Lumen Health S.p.A.,Middle East,3000,75,Healthy,Deployment push,Agent,,"Hi team at Lumen Health S.p.A.,
+ACC-1293,Lumen Health S.p.A.,Middle East,3000,75,Healthy,Deployment push,Agent,,,"Hi team at Lumen Health S.p.A.,
 
 You have 11 of 50 Data Governance licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1294,Helio Telecom BV,Southern Europe,12000,50,Watch,Re-engagement,Agent,,"Hi team at Helio Telecom BV,
+ACC-1294,Helio Telecom BV,Southern Europe,12000,50,Watch,Re-engagement,Agent,,,"Hi team at Helio Telecom BV,
 
 We noticed usage of Endpoint Protection has dropped recently. Has anything changed on your side? I would be glad to show what's new and help your team get back on track.",silent_churn
-ACC-1295,Vela Insurance BV,Nordics,15000,40,At risk,Re-engagement,Human CSM,at risk with renewal in 21 days,,silent_churn
-ACC-1296,Faro Health GmbH,Nordics,15000,100,Healthy,Renewal prep,Agent,,"Hi team at Faro Health GmbH,
+ACC-1295,Vela Insurance BV,Nordics,15000,40,At risk,Re-engagement,Human CSM,at risk with renewal in 21 days,Freja Lindqvist,,silent_churn
+ACC-1296,Faro Health GmbH,Nordics,15000,100,Healthy,Renewal prep,Agent,,,"Hi team at Faro Health GmbH,
 
 Your renewal is coming up on 2027-02-26. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1297,Sole Retail AB,Southern Europe,12000,100,Healthy,Renewal prep,Agent,,"Hi team at Sole Retail AB,
+ACC-1297,Sole Retail AB,Southern Europe,12000,100,Healthy,Renewal prep,Agent,,,"Hi team at Sole Retail AB,
 
 Your renewal is coming up on 2027-02-15. Before then, I would like to review the value you have seen this year and plan the next one together. Does a short review call suit you?",healthy
-ACC-1298,Rivo Foods SAS,Nordics,2000,75,Healthy,Deployment push,Agent,,"Hi team at Rivo Foods SAS,
+ACC-1298,Rivo Foods SAS,Nordics,2000,75,Healthy,Deployment push,Agent,,,"Hi team at Rivo Foods SAS,
 
 You have 2 of 25 Identity Security licences live today. Teams that complete the rollout see the full value much sooner. Can I share a short deployment checklist and book a 30-minute session with your admin?",low_deployment
-ACC-1299,Cobalt Labs GmbH,UK & Ireland,30000,90,Healthy,Adoption tips,Agent,,"Hi team at Cobalt Labs GmbH,
+ACC-1299,Cobalt Labs GmbH,UK & Ireland,30000,90,Healthy,Adoption tips,Agent,,,"Hi team at Cobalt Labs GmbH,
 
 Here are three quick tips to get even more from Backup & Recovery this quarter. Let me know if you would like a short session for your team.",healthy
